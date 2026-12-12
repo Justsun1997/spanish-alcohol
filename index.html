@@ -1,0 +1,3987 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Casa Malta Barcelona showcases Spanish Inedit Damm and Karrota Eight Flowers IPA—from the copper brewing workshop and automated bottling production line to finished crate packing and chilled bar display.">
+<meta property="og:title" content="Casa Malta — Inedit Damm & Karrota Eight Flowers IPA, Barcelona">
+<meta property="og:description" content="Explore Spanish Inedit Damm and Karrota Eight Flowers IPA across their brewing workshop, bottling production line, finished product packing, and Barcelona bar display.">
+<meta name="theme-color" content="#3B2F28">
+<title>Casa Malta — Inedit Damm &amp; Karrota Eight Flowers IPA, Barcelona</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Caveat:wght@500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* =========================================================
+   0. TOKENS & RESET — ESPRESSO, CREAM & UMBER POSTER SYSTEM
+   ========================================================= */
+:root {
+  --void: #241A15;
+  --paper: #3B2F28;
+  --surface: #4A3B32;
+  --deep: #2E231D;
+  --cream: #FBF9EF;
+  --cream-ink: #2A1E19;
+  --umber: #593323;
+  --taupe: #A5977B;
+  --stone: #ECEAE0;
+  --olive: #3D4122;
+
+  --ink: #FBF9EF;
+  --ink-2: #D4C8BA;
+  --blush: #FBF9EF;
+  --blush-soft: rgba(251, 249, 239, 0.14);
+  --blush-ink: #2A1E19;
+
+  --m: clamp(20px, 3.2vw, 56px);
+  --g: clamp(16px, 2vw, 28px);
+  --sec: clamp(56px, 7vw, 112px);
+
+  --rule-data: 1px solid rgba(251, 249, 239, 0.22);
+  --rule-ui: 1px solid rgba(251, 249, 239, 0.44);
+  --rule-stone: 1px solid rgba(35, 28, 25, 0.16);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --t-fast: 160ms;
+  --t-ui: 260ms;
+
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --font-script: "Caveat", Georgia, cursive;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: var(--font-sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  background: var(--paper);
+  color: var(--ink);
+  overflow-x: clip;
+  scroll-margin-top: 72px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: clamp(15px, 1.05vw, 17px);
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--paper);
+  overflow-x: clip;
+}
+
+h1, h2, h3, h4, p, ul, ol, dl, dd, dt, figure, blockquote {
+  margin: 0;
+}
+
+ul, ol {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input, textarea, select {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  border-radius: 0;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+}
+
+:focus-visible {
+  outline: 2px solid var(--blush);
+  outline-offset: 3px;
+}
+
+html.on-home-route :focus-visible {
+  outline-color: #231C19;
+}
+
+h1[tabindex="-1"]:focus,
+h2[tabindex="-1"]:focus,
+main[tabindex="-1"]:focus {
+  outline: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.skip-link {
+  position: fixed;
+  left: -9999px;
+  top: 0;
+  z-index: 300;
+  padding: 12px 16px;
+  background: var(--blush);
+  color: var(--blush-ink);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.skip-link:focus {
+  left: 12px;
+  top: 12px;
+}
+
+/* =========================================================
+   1. TYPOGRAPHY & COMMON INTERACTIVE PRIMITIVES
+   ========================================================= */
+.sec-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  margin-bottom: 14px;
+}
+
+.sec-kicker::before {
+  content: "";
+  width: 24px;
+  height: 1px;
+  background: var(--blush);
+}
+
+.t-script {
+  font-family: var(--font-script);
+  font-size: clamp(22px, 1.8vw, 28px);
+  font-weight: 500;
+  line-height: 1.05;
+  color: var(--ink-2);
+  display: inline-block;
+  margin-bottom: 6px;
+}
+
+.t-h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(32px, 4.2vw, 58px);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  color: var(--cream);
+  text-wrap: balance;
+}
+
+.t-h2 em {
+  font-style: italic;
+}
+
+.t-h3 {
+  font-family: var(--font-serif);
+  font-size: clamp(22px, 2.2vw, 32px);
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+.t-lead {
+  font-size: clamp(16px, 1.25vw, 19px);
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 22px;
+  background: var(--umber);
+  color: var(--cream);
+  border: 1px solid rgba(251, 249, 239, 0.34);
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background var(--t-fast) var(--ease-out), color var(--t-fast) var(--ease-out), transform var(--t-fast) var(--ease-out), border-color var(--t-fast) var(--ease-out);
+}
+
+.btn:hover {
+  background: var(--cream);
+  border-color: var(--cream);
+  color: var(--cream-ink);
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 20px;
+  background: transparent;
+  color: var(--cream);
+  border: var(--rule-ui);
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background var(--t-fast) var(--ease-out), color var(--t-fast) var(--ease-out), border-color var(--t-fast) var(--ease-out);
+}
+
+.btn-outline:hover {
+  background: var(--cream);
+  border-color: var(--cream);
+  color: var(--cream-ink);
+}
+
+.tlink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--cream);
+  border-bottom: 1px solid rgba(251, 249, 239, 0.45);
+  white-space: nowrap;
+  transition: color var(--t-fast) var(--ease-out), border-color var(--t-fast) var(--ease-out);
+}
+
+.tlink:hover {
+  color: var(--ink-2);
+  border-bottom-color: var(--ink-2);
+}
+
+/* =========================================================
+   2. TOP BAR & MINI HEADER (CLEAN 3-ZONE CONTRACT)
+   ========================================================= */
+.top-bar {
+  position: absolute;
+  inset: 0 0 auto 0;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  height: 72px;
+  padding: 0 var(--m);
+  background: transparent;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.25em;
+  min-height: 44px;
+  padding: 8px 0;
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--blush);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.logo em {
+  font-style: italic;
+  font-weight: 400;
+}
+
+.main-nav {
+  display: none;
+  align-items: center;
+  gap: 28px;
+}
+
+@media (min-width: 768px) {
+  .main-nav {
+    display: flex;
+  }
+}
+
+.main-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 4px 0;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  white-space: nowrap;
+  flex-shrink: 0;
+  border-bottom: 1.5px solid transparent;
+  transition: color var(--t-fast) var(--ease-out), border-color var(--t-fast) var(--ease-out);
+}
+
+.main-nav a:hover,
+.main-nav a[aria-current="page"] {
+  color: var(--blush);
+  border-bottom-color: var(--blush);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.menu-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  padding: 0 14px;
+  border: var(--rule-ui);
+  color: var(--blush);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+@media (min-width: 768px) {
+  .menu-btn {
+    display: none;
+  }
+}
+
+.bag-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 18px;
+  background: var(--cream);
+  color: var(--cream-ink);
+  border: 1px solid var(--cream);
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background var(--t-fast) var(--ease-out), color var(--t-fast) var(--ease-out), border-color var(--t-fast) var(--ease-out);
+}
+
+.bag-cta:hover {
+  background: var(--umber);
+  border-color: rgba(251, 249, 239, 0.5);
+  color: var(--cream);
+}
+
+html:not(.on-home-route) .top-bar {
+  background: var(--paper);
+}
+
+/* Home route light-stone ink overrides for transparent top-bar */
+html.on-home-route .top-bar .logo {
+  color: #231C19;
+}
+
+html.on-home-route .top-bar .main-nav a {
+  color: rgba(35, 28, 25, 0.72);
+}
+
+html.on-home-route .top-bar .main-nav a:hover,
+html.on-home-route .top-bar .main-nav a[aria-current="page"] {
+  color: #231C19;
+  border-bottom-color: #231C19;
+}
+
+html.on-home-route .top-bar .menu-btn {
+  color: #231C19;
+  border-color: rgba(35, 28, 25, 0.35);
+}
+
+html.on-home-route .top-bar .bag-cta {
+  background: #231C19;
+  color: #ECEAE0;
+  border-color: #231C19;
+  border-radius: 0;
+}
+
+html.on-home-route .top-bar .bag-cta:hover {
+  background: #3D4122;
+  border-color: #3D4122;
+}
+
+@media (max-width: 767px) {
+  .top-bar {
+    height: auto;
+    min-height: 76px;
+    padding: 24px var(--m) 12px;
+    gap: 12px;
+  }
+}
+
+/* Top-bar remains non-fixed at the top of the page and scrolls with content */
+
+.page:not([data-route="home"]) {
+  padding-top: 72px;
+}
+
+@media (max-width: 767px) {
+  .page:not([data-route="home"]) {
+    padding-top: 76px;
+  }
+}
+
+/* =========================================================
+   3. HERO SECTION — STAGGERED SHARP FOOD PHOTOGRAPHY
+   ========================================================= */
+.hero {
+  position: relative;
+  width: 100%;
+  overflow-x: clip;
+  background: var(--stone);
+  color: var(--olive);
+}
+
+.hero-collage-wrap {
+  width: 100%;
+  padding-top: calc(72px + clamp(16px, 2.2vw, 28px));
+  padding-bottom: clamp(112px, calc(4.2vw + 80px), 140px);
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 767px) {
+  .hero-collage-wrap {
+    padding-top: calc(76px + 16px);
+  }
+}
+
+.hero-lead-note {
+  padding: 0 var(--m);
+  max-width: 46ch;
+  font-size: clamp(10.5px, 0.78vw, 12px);
+  font-weight: 500;
+  line-height: 1.45;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--olive);
+}
+
+.hero-strip {
+  margin-top: clamp(22px, 3vw, 40px);
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(12px, 1.5vw, 24px);
+  padding: clamp(18px, 2.5vw, 36px) var(--m);
+}
+
+.hero-card {
+  position: relative;
+  flex: 1 1 0;
+  border-radius: 0;
+  overflow: hidden;
+  border: 0;
+  background: #231C19;
+  box-shadow: 0 14px 30px rgba(20, 14, 12, 0.18);
+  transition: transform 240ms var(--ease-out);
+}
+
+.hero-card:hover {
+  transform: translateY(-4px) scale(1.015);
+  z-index: 6;
+}
+
+.hero-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-card--1 { flex: 0.92 1 0; aspect-ratio: 3 / 3.4; transform: translateY(-9%); z-index: 1; }
+.hero-card--2 { flex: 1.48 1 0; aspect-ratio: 3 / 3.7; transform: translateY(10%); z-index: 2; }
+.hero-card--3 { flex: 2.05 1 0; aspect-ratio: 1 / 0.95; transform: translateY(-9%); z-index: 3; }
+.hero-card--4 { flex: 1.25 1 0; aspect-ratio: 3 / 4; transform: translateY(-1%); z-index: 4; }
+.hero-card--5 { flex: 1.38 1 0; aspect-ratio: 3 / 3.45; transform: translateY(13%); z-index: 3; }
+.hero-card--6 { flex: 1.0 1 0; aspect-ratio: 3 / 3.55; transform: translateY(-2%); z-index: 4; }
+
+.hero-card--1:hover { transform: translateY(calc(-9% - 4px)); }
+.hero-card--2:hover { transform: translateY(calc(10% - 4px)); }
+.hero-card--3:hover { transform: translateY(calc(-9% - 4px)); }
+.hero-card--4:hover { transform: translateY(calc(-1% - 4px)); }
+.hero-card--5:hover { transform: translateY(calc(13% - 4px)); }
+.hero-card--6:hover { transform: translateY(calc(-2% - 4px)); }
+
+@media (max-width: 639px) {
+  .hero-strip {
+    gap: 10px;
+  }
+  .hero-card--1,
+  .hero-card--6 {
+    display: none;
+  }
+  .hero-card--2 { flex: 1.15 1 0; }
+  .hero-card--3 { flex: 1.7 1 0; }
+  .hero-card--4 { flex: 1.1 1 0; }
+  .hero-card--5 { flex: 1.15 1 0; }
+}
+
+.hero-title-row {
+  margin-top: clamp(22px, 3.4vw, 44px);
+  padding: 0 var(--m);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+@media (min-width: 1024px) {
+  .hero-title-row {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+}
+
+.hero-hl {
+  font-family: var(--font-sans);
+  font-size: clamp(34px, 5.75vw, 88px);
+  font-weight: 800;
+  line-height: 0.96;
+  letter-spacing: -0.035em;
+  color: var(--olive);
+  text-wrap: balance;
+  max-width: 22ch;
+}
+
+.hero-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  flex-shrink: 0;
+}
+
+.hero-btn-dark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 22px;
+  background: #231C19;
+  color: var(--stone);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.hero-btn-dark:hover {
+  background: var(--olive);
+}
+
+.hero-link-dark {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #231C19;
+  padding: 10px 0;
+  border-bottom: 1.5px solid rgba(35, 28, 25, 0.45);
+  white-space: nowrap;
+}
+
+.hero-link-dark:hover {
+  border-bottom-color: #231C19;
+}
+
+/* =========================================================
+   3B. BROWN-BRANDED THREE-CARD EDITORIAL POSTER BAND
+   ========================================================= */
+.poster-band {
+  padding: clamp(44px, 5.5vw, 84px) var(--m);
+  background: #3B2F28;
+}
+
+.poster-triptych {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(16px, 2vw, 28px);
+  max-width: 1480px;
+  margin: 0 auto;
+}
+
+@media (min-width: 900px) {
+  .poster-triptych {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.poster-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  aspect-ratio: 3 / 3.4;
+  border-radius: 6px;
+  overflow: hidden;
+  text-decoration: none;
+  transition: transform 220ms var(--ease-out), box-shadow 220ms var(--ease-out);
+}
+
+.poster-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 22px 40px rgba(0, 0, 0, 0.42);
+}
+
+/* Card 1 — Cream Typographic Poster */
+.poster-card--text {
+  background: #FBF9EF;
+  color: #2A1E19;
+  padding: clamp(18px, 2vw, 26px);
+  justify-content: space-between;
+  container-type: inline-size;
+}
+
+.poster-text-flow {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-family: var(--font-sans);
+  font-size: clamp(20px, 7.6cqw, 36px);
+  font-weight: 400;
+  line-height: 1.06;
+  letter-spacing: -0.03em;
+  color: #2A1E19;
+}
+
+.poster-text-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.22em;
+}
+
+.poster-stroke {
+  color: transparent;
+  -webkit-text-stroke: 1.15px #2A1E19;
+  font-weight: 500;
+}
+
+.poster-inline-thumb {
+  display: inline-block;
+  width: 1.02em;
+  height: 1.02em;
+  object-fit: cover;
+  border-radius: 3px;
+  vertical-align: middle;
+}
+
+.poster-text-foot {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 12px;
+  font-size: 10.5px;
+  letter-spacing: -0.01em;
+  color: rgba(42, 30, 25, 0.85);
+}
+
+/* Card 2 — Olive-Taupe Photographic Poster */
+.poster-card--photo {
+  background: #A5977B;
+}
+
+.poster-bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.poster-card--photo .poster-bg-img {
+  object-position: center 22%;
+}
+
+.poster-photo-overlay {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  text-align: center;
+  padding: clamp(18px, 2.2vw, 28px) clamp(16px, 2vw, 24px);
+  color: #FBF9EF;
+  background: linear-gradient(180deg, rgba(28, 22, 17, 0.16) 0%, rgba(28, 22, 17, 0.06) 54%, rgba(20, 15, 11, 0.78) 100%);
+}
+
+.poster-photo-cap {
+  font-size: 10.5px;
+  line-height: 1.42;
+  max-width: 34ch;
+  color: rgba(251, 249, 239, 0.92);
+}
+
+/* Card 3 — Rust-Brown Supper Club Poster */
+.poster-card--event {
+  background: #593323;
+}
+
+.poster-event-overlay {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(18px, 2.2vw, 26px);
+  color: #FBF9EF;
+  background: linear-gradient(180deg, rgba(42, 24, 17, 0.72) 0%, rgba(56, 33, 23, 0.44) 46%, rgba(30, 17, 12, 0.86) 100%);
+}
+
+.poster-event-top {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: clamp(9.5px, 0.8vw, 11.5px);
+  letter-spacing: 0.06em;
+  line-height: 1.45;
+  text-transform: uppercase;
+  color: rgba(251, 249, 239, 0.92);
+}
+
+.poster-event-top-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.poster-event-sides {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.poster-event-vert {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 10px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: rgba(251, 249, 239, 0.88);
+}
+
+.poster-event-bottom {
+  display: flex;
+  flex-direction: column;
+}
+
+.poster-event-script {
+  align-self: center;
+  font-family: "Caveat", var(--font-serif), cursive;
+  font-size: clamp(28px, 2.8vw, 40px);
+  font-weight: 500;
+  line-height: 1;
+  transform: rotate(-7deg);
+  margin-bottom: 12px;
+  color: #FBF9EF;
+}
+
+.poster-event-title {
+  font-family: var(--font-sans);
+  font-size: clamp(24px, 2.35vw, 35px);
+  font-weight: 500;
+  line-height: 0.96;
+  letter-spacing: -0.025em;
+  text-transform: uppercase;
+  color: #FBF9EF;
+}
+
+/* =========================================================
+   3C. EDITORIAL MAGAZINE PROFILE SPREAD (ON BROWN PAPER)
+   ========================================================= */
+.editorial-sec {
+  padding: clamp(44px, 5.5vw, 84px) var(--m);
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.editorial-wrap {
+  max-width: 1480px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(48px, 6.5vw, 96px);
+}
+
+.editorial-top {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(24px, 3vw, 48px);
+  align-items: start;
+}
+
+@media (min-width: 900px) {
+  .editorial-top {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.editorial-byline-name {
+  font-size: clamp(13px, 1vw, 15px);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--cream);
+}
+
+.editorial-lead-col {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(16px, 2vw, 24px);
+}
+
+.editorial-lead-photo {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  background: var(--surface);
+  border: 0;
+  border-radius: 0;
+}
+
+.editorial-lead-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 46%;
+  display: block;
+}
+
+.editorial-meta-stack {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid rgba(251, 249, 239, 0.42);
+}
+
+.editorial-intro {
+  padding: clamp(14px, 1.8vw, 22px) 0 clamp(18px, 2.2vw, 28px);
+  border-bottom: 1px solid rgba(251, 249, 239, 0.42);
+  font-size: clamp(17px, 1.4vw, 21px);
+  font-weight: 400;
+  line-height: 1.32;
+  letter-spacing: -0.015em;
+  color: var(--cream);
+}
+
+.editorial-credit {
+  padding: 12px 0 14px;
+  border-bottom: 1px solid rgba(251, 249, 239, 0.42);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.editorial-credit-role {
+  font-size: clamp(13px, 1.05vw, 15px);
+  font-weight: 400;
+  color: var(--ink-2);
+}
+
+.editorial-credit-name {
+  font-size: clamp(14px, 1.1vw, 16px);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--cream);
+}
+
+.editorial-cols {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px var(--g);
+}
+
+@media (min-width: 900px) {
+  .editorial-cols {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0 var(--g);
+  }
+}
+
+.editorial-col {
+  border-left: 1px solid rgba(251, 249, 239, 0.4);
+  padding-left: clamp(14px, 1.4vw, 20px);
+  font-size: clamp(13px, 0.94vw, 14.5px);
+  font-weight: 400;
+  line-height: 1.5;
+  color: rgba(251, 249, 239, 0.9);
+  display: flex;
+  flex-direction: column;
+}
+
+.editorial-col p + p {
+  text-indent: 1.4em;
+}
+
+.editorial-col em {
+  font-style: italic;
+}
+
+.editorial-folio {
+  margin-top: clamp(14px, 1.6vw, 20px);
+  padding-left: clamp(14px, 1.4vw, 20px);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--ink-2);
+}
+
+/* =========================================================
+   4. MENU GRID & CREAM POSTER DISH CARDS
+   ========================================================= */
+.kitchen-sec,
+.menu-page-sec {
+  padding: var(--sec) var(--m);
+  background: var(--paper);
+}
+
+.sec-head-split {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: clamp(28px, 4vw, 48px);
+}
+
+@media (min-width: 900px) {
+  .sec-head-split {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: clamp(24px, 3vw, 40px);
+}
+
+.filter-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 16px;
+  border: var(--rule-data);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--ink-2);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background var(--t-fast) var(--ease-out), color var(--t-fast) var(--ease-out), border-color var(--t-fast) var(--ease-out);
+}
+
+.filter-btn:hover {
+  border-color: var(--cream);
+  color: var(--cream);
+}
+
+.filter-btn[aria-pressed="true"] {
+  background: var(--cream);
+  border-color: var(--cream);
+  color: var(--cream-ink);
+}
+
+.dish-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px var(--g);
+}
+
+@media (min-width: 720px) {
+  .dish-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1120px) {
+  .dish-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.dish-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--cream);
+  color: var(--cream-ink);
+  border: 0;
+  border-radius: 0;
+  overflow: hidden;
+  transition: transform 200ms var(--ease-out), box-shadow 200ms var(--ease-out);
+}
+
+#page-home .kitchen-sec .dish-card {
+  border-radius: 0;
+}
+
+.dish-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 34px rgba(18, 12, 9, 0.35);
+}
+
+.dish-media {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--taupe);
+}
+
+.dish-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 420ms var(--ease-out);
+}
+
+.dish-card:hover .dish-media img {
+  transform: scale(1.03);
+}
+
+.photo-fallback {
+  position: relative;
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.photo-fallback.is-missing::after {
+  content: attr(data-fallback);
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--cream);
+  background: var(--surface);
+}
+
+.dish-body {
+  padding: 22px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  gap: 10px;
+}
+
+.dish-kicker {
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #6B574B;
+}
+
+.dish-head-line {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.dish-name {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--cream-ink);
+}
+
+.dish-name a:hover {
+  color: var(--umber);
+}
+
+.dish-price {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--umber);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.dish-desc {
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: #4A3B32;
+  flex: 1 1 auto;
+}
+
+.dish-foot {
+  margin-top: 8px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(42, 30, 25, 0.16);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.dish-card .tlink {
+  color: var(--cream-ink);
+  border-bottom: none;
+}
+
+.dish-card .tlink:hover {
+  color: var(--umber);
+}
+
+.dish-add-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0 16px;
+  background: var(--cream-ink);
+  color: var(--cream);
+  border: 1px solid var(--cream-ink);
+  border-radius: 4px;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: background var(--t-fast) var(--ease-out), color var(--t-fast) var(--ease-out), border-color var(--t-fast) var(--ease-out);
+}
+
+.dish-add-btn:hover {
+  background: var(--umber);
+  border-color: var(--umber);
+  color: var(--cream);
+}
+
+/* =========================================================
+   5. DINING ROOM SPREAD & UMBER/CREAM SHOWCASE
+   ========================================================= */
+.room-sec {
+  padding: var(--sec) var(--m);
+  background: var(--paper);
+}
+
+.room-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--g);
+  align-items: stretch;
+}
+
+@media (min-width: 1024px) {
+  .room-grid {
+    grid-template-columns: 7fr 5fr;
+  }
+}
+
+.room-photo {
+  position: relative;
+  min-height: 340px;
+  border-radius: 0;
+  overflow: hidden;
+  border: 0;
+}
+
+.room-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.room-panel {
+  padding: clamp(24px, 3vw, 44px);
+  background: var(--umber);
+  color: var(--cream);
+  border: 0;
+  border-radius: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.room-panel .btn {
+  background: var(--cream);
+  color: var(--cream-ink);
+  border-color: var(--cream);
+}
+
+.room-panel .btn:hover {
+  background: var(--deep);
+  color: var(--cream);
+  border-color: rgba(251, 249, 239, 0.5);
+}
+
+.info-dl {
+  border-top: var(--rule-data);
+}
+
+.info-dl-row {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: var(--rule-data);
+  align-items: baseline;
+}
+
+.info-dl dt {
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+.info-dl dd {
+  font-size: 14.5px;
+  color: var(--cream);
+}
+
+/* Editorial Two-Column Ritual Card on Espresso (No Rounded Corners) */
+.diptych-sec {
+  padding: var(--sec) var(--m);
+  background: var(--paper);
+}
+
+.diptych-frame {
+  display: grid;
+  grid-template-columns: 1fr;
+  border: 0;
+  background: var(--cream);
+  color: var(--cream-ink);
+  border-radius: 0;
+  overflow: hidden;
+  gap: 0;
+}
+
+@media (min-width: 900px) {
+  .diptych-frame {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.ritual-copy {
+  padding: clamp(28px, 3.8vw, 54px) clamp(22px, 3.2vw, 44px);
+  background: var(--cream);
+  color: #1E1815;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(20px, 2.6vw, 34px);
+  border-radius: 0;
+}
+
+.ritual-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(18px, 2.4vw, 28px);
+}
+
+.ritual-title {
+  font-family: var(--font-serif);
+  font-size: clamp(38px, 4.7vw, 68px);
+  font-weight: 400;
+  line-height: 0.94;
+  letter-spacing: -0.04em;
+  text-align: center;
+  color: #1E1815;
+}
+
+.ritual-tm {
+  font-family: var(--font-sans);
+  font-size: 0.16em;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  vertical-align: super;
+  margin-left: 3px;
+}
+
+.ritual-body {
+  font-family: var(--font-serif);
+  font-size: clamp(12.5px, 0.96vw, 14.5px);
+  line-height: 1.46;
+  letter-spacing: -0.01em;
+  color: #241C18;
+  text-align: left;
+  width: 100%;
+}
+
+.ritual-photo {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  border-radius: 0;
+  overflow: hidden;
+  background: var(--taupe);
+}
+
+.ritual-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+  display: block;
+}
+
+/* =========================================================
+   6. CELLAR INTERACTIVE PAIRING SECTION
+   ========================================================= */
+.cellar-sec {
+  padding: var(--sec) var(--m);
+  background: var(--paper);
+}
+
+.cellar-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--g);
+  align-items: stretch;
+}
+
+@media (min-width: 1024px) {
+  .cellar-grid {
+    grid-template-columns: 5fr 7fr;
+  }
+}
+
+.cellar-photo {
+  border: 0;
+  border-radius: 0;
+  overflow: hidden;
+  min-height: 420px;
+}
+
+.cellar-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cellar-list {
+  display: flex;
+  flex-direction: column;
+  border-top: var(--rule-ui);
+}
+
+.cellar-row {
+  display: grid;
+  grid-template-columns: 44px 1fr auto;
+  gap: 12px 20px;
+  align-items: center;
+  width: 100%;
+  padding: 20px 16px;
+  text-align: left;
+  border-bottom: var(--rule-data);
+  transition: background var(--t-fast) var(--ease-out);
+}
+
+.cellar-row:hover {
+  background: rgba(251, 249, 239, 0.06);
+}
+
+.cellar-row[aria-selected="true"] {
+  background: var(--umber);
+}
+
+.cellar-idx {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--cream);
+}
+
+.cellar-detail {
+  margin-top: 20px;
+  padding: 24px 28px;
+  background: var(--cream);
+  color: var(--cream-ink);
+  border: 1px solid rgba(42, 30, 25, 0.18);
+  border-radius: 6px;
+}
+
+.cellar-detail .t-h3 {
+  color: var(--cream-ink);
+}
+
+.stage-spec-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px 20px;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(42, 30, 25, 0.16);
+}
+
+@media (min-width: 640px) {
+  .stage-spec-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.stage-spec-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.stage-spec-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #6B574B;
+}
+
+.stage-spec-val {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--cream-ink);
+}
+
+/* =========================================================
+   6B. ESPRESSO BROWN EDITORIAL FOOD COLLAGE (HOME SECTION 6)
+   ========================================================= */
+.collage-sec {
+  padding: clamp(56px, 7vw, 108px) var(--m);
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.collage-sec .t-script {
+  color: var(--ink-2);
+}
+
+.collage-sec .t-h2 {
+  color: var(--cream);
+}
+
+.collage-sec .tlink {
+  color: var(--cream);
+  border-bottom-color: rgba(251, 249, 239, 0.45);
+}
+
+.collage-sec .tlink:hover {
+  color: var(--ink-2);
+  border-bottom-color: var(--ink-2);
+}
+
+.collage-dialogue {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto clamp(40px, 5vw, 68px);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px clamp(28px, 4.5vw, 64px);
+}
+
+@media (min-width: 768px) {
+  .collage-dialogue {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.dialogue-col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-family: var(--font-serif);
+  font-size: clamp(13.5px, 1vw, 15px);
+  line-height: 1.5;
+  color: rgba(251, 249, 239, 0.92);
+}
+
+.dialogue-spk {
+  font-family: var(--font-sans);
+  font-size: 0.84em;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--cream);
+  margin-right: 6px;
+}
+
+.collage-stage {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-auto-rows: 170px;
+  gap: 18px;
+  container-type: inline-size;
+}
+
+.col-tile {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border: 0;
+  border-radius: 0;
+  transition: transform 240ms var(--ease-out), box-shadow 240ms var(--ease-out);
+}
+
+.col-tile:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 34px rgba(18, 12, 9, 0.42);
+}
+
+.col-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.col-tile--strip {
+  grid-column: 1 / -1;
+}
+
+.col-tile--main {
+  grid-column: 1 / -1;
+  grid-row: span 2;
+}
+
+.col-tile--apron img {
+  object-position: center 62%;
+}
+
+@media (min-width: 720px) {
+  .collage-stage {
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(8, clamp(68px, 6.8vw, 96px));
+  }
+  .col-tile--top { grid-column: 4 / 8; grid-row: 1 / 4; }
+  .col-tile--apron { grid-column: 8 / 11; grid-row: 2 / 4; }
+  .col-tile--strip { grid-column: 2 / 10; grid-row: 4 / 5; }
+  .col-tile--card { grid-column: 10 / 13; grid-row: 4 / 7; }
+  .col-tile--melt { grid-column: 1 / 5; grid-row: 5 / 7; }
+  .col-tile--main { grid-column: 5 / 10; grid-row: 5 / 8; }
+  .col-tile--bottom { grid-column: 2 / 5; grid-row: 7 / 9; }
+}
+
+.col-melt-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 16px;
+  background: rgba(18, 12, 9, 0.28);
+  color: #FFFFFF;
+}
+
+.col-melt-title {
+  font-family: var(--font-sans);
+  font-size: clamp(22px, 4cqw, 40px);
+  font-weight: 800;
+  line-height: 0.92;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+
+.col-melt-sub {
+  margin-top: 8px;
+  font-size: clamp(11px, 1.35cqw, 14px);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.col-arch-mark {
+  position: absolute;
+  left: 20px;
+  top: 0;
+  display: flex;
+  gap: 6px;
+  pointer-events: none;
+}
+
+.col-arch-lobe {
+  width: clamp(32px, 4.8cqw, 48px);
+  height: clamp(46px, 6.8cqw, 68px);
+  background: #FFFFFF;
+  border-radius: 0 0 32px 32px;
+}
+
+.col-tile--card {
+  background: #EFEFE9;
+  padding: clamp(12px, 1.6cqw, 18px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.col-card-inner {
+  width: 100%;
+  flex: 1 1 auto;
+  overflow: hidden;
+  background: #D8C7B4;
+}
+
+.col-card-label {
+  margin-top: 10px;
+  font-family: var(--font-serif);
+  font-size: clamp(18px, 2.6cqw, 26px);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: #2A1E19;
+  line-height: 1;
+}
+
+/* =========================================================
+   7. RESERVATION FORM, DISH DETAIL & INNER HEADERS
+   ========================================================= */
+.route-head {
+  padding: clamp(32px, 4.5vw, 64px) var(--m) clamp(28px, 3.5vw, 48px);
+  background: var(--paper);
+}
+
+.route-head-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 780px;
+}
+
+.reserve-grid {
+  padding: var(--sec) var(--m);
+  background: var(--paper);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px var(--g);
+}
+
+@media (min-width: 1024px) {
+  .reserve-grid {
+    grid-template-columns: 7fr 5fr;
+  }
+}
+
+.form-box {
+  background: var(--cream);
+  color: var(--cream-ink);
+  border: 0;
+  border-radius: 0;
+  padding: clamp(24px, 3.5vw, 44px);
+}
+
+.field-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 640px) {
+  .field-grid--2 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.field-label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--umber);
+}
+
+.input {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 14px;
+  background: var(--cream);
+  color: var(--cream-ink);
+  border: 1px solid rgba(251, 249, 239, 0.45);
+  border-radius: 0;
+}
+
+.input::placeholder {
+  color: #6B574B;
+}
+
+.form-box .input {
+  background: #FFFFFF;
+  color: var(--cream-ink);
+  border: 1px solid rgba(42, 30, 25, 0.32);
+}
+
+.input:focus {
+  border-color: var(--umber);
+  outline: none;
+}
+
+.textarea {
+  min-height: 96px;
+  resize: vertical;
+}
+
+.slot-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.slot-btn {
+  min-height: 42px;
+  padding: 0 16px;
+  border: 1px solid rgba(42, 30, 25, 0.28);
+  border-radius: 0;
+  color: var(--cream-ink);
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.slot-btn[aria-pressed="true"] {
+  background: var(--cream-ink);
+  border-color: var(--cream-ink);
+  color: var(--cream);
+}
+
+.form-box .btn {
+  background: var(--umber);
+  color: var(--cream);
+  border-color: var(--umber);
+}
+
+.form-box .btn:hover {
+  background: var(--cream-ink);
+  border-color: var(--cream-ink);
+  color: var(--cream);
+}
+
+.err-msg {
+  margin-top: 6px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--umber);
+}
+
+.drawer .err-msg {
+  color: var(--cream);
+}
+
+.confirm-card {
+  padding: 28px;
+  background: var(--umber);
+  color: var(--cream);
+  border: 0;
+  border-radius: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Dish Detail View */
+.dish-pdp {
+  padding: clamp(32px, 5vw, 72px) var(--m);
+  background: var(--paper);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+  align-items: stretch;
+}
+
+@media (min-width: 960px) {
+  .dish-pdp {
+    grid-template-columns: 7fr 5fr;
+  }
+}
+
+.dish-pdp-photo {
+  border: 0;
+  border-radius: 0;
+  overflow: hidden;
+  min-height: 360px;
+}
+
+.dish-pdp-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dish-pdp-panel {
+  padding: clamp(28px, 3.6vw, 48px);
+  background: var(--cream);
+  color: var(--cream-ink);
+  border: 0;
+  border-radius: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.dish-pdp-panel .t-h2 {
+  color: var(--cream-ink);
+}
+
+.dish-pdp-panel .tlink {
+  color: var(--cream-ink);
+  border-bottom-color: rgba(42, 30, 25, 0.35);
+}
+
+.dish-pdp-panel .tlink:hover {
+  color: var(--umber);
+  border-bottom-color: var(--umber);
+}
+
+.dish-pdp-panel .btn {
+  background: var(--cream-ink);
+  border-color: var(--cream-ink);
+  color: var(--cream);
+}
+
+.dish-pdp-panel .btn:hover {
+  background: var(--umber);
+  border-color: var(--umber);
+}
+
+.dish-pdp-panel .btn-outline {
+  color: var(--cream-ink);
+  border-color: rgba(42, 30, 25, 0.45);
+}
+
+.dish-pdp-panel .btn-outline:hover {
+  background: var(--umber);
+  border-color: var(--umber);
+  color: var(--cream);
+}
+
+/* Story & Inner Editorial Layouts */
+.story-band {
+  padding: var(--sec) var(--m);
+  background: var(--paper);
+}
+
+.story-triptych-sec {
+  padding: 0 var(--m) var(--sec);
+  background: var(--paper);
+}
+
+.story-triptych {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+@media (min-width: 900px) {
+  .story-triptych {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.story-triptych-item {
+  position: relative;
+  aspect-ratio: 3 / 3.7;
+  overflow: hidden;
+  border: 0;
+  border-radius: 0;
+  background: var(--surface);
+}
+
+.story-triptych-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.story-triptych-cap {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 20px 22px;
+  background: linear-gradient(180deg, rgba(20, 14, 11, 0) 0%, rgba(20, 14, 11, 0.82) 100%);
+  color: var(--cream);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.story-grid {
+  padding: var(--sec) var(--m);
+  background: var(--paper);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+@media (min-width: 900px) {
+  .story-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.story-card {
+  background: var(--cream);
+  color: var(--cream-ink);
+  border: 0;
+  border-radius: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.story-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 0;
+}
+
+.story-card-body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.story-card .t-h3 {
+  color: var(--cream-ink);
+}
+
+.menu-notes-wrap {
+  margin-top: clamp(48px, 6vw, 80px);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px var(--g);
+}
+
+@media (min-width: 900px) {
+  .menu-notes-wrap {
+    grid-template-columns: 5fr 7fr;
+  }
+}
+
+/* Additional Story Editorial Layouts (on #3B2F28) */
+.story-essay-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(28px, 4vw, 56px);
+  align-items: stretch;
+}
+
+@media (min-width: 960px) {
+  .story-essay-grid {
+    grid-template-columns: 5fr 7fr;
+  }
+}
+
+.story-photo-figure {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.story-photo-frame {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: var(--surface);
+  border: 0;
+  border-radius: 0;
+}
+
+.story-photo-frame--wide {
+  aspect-ratio: 16 / 10;
+}
+
+.story-photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.story-photo-cap {
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+.story-two-col {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px clamp(24px, 3vw, 44px);
+  border-top: 1px solid rgba(251, 249, 239, 0.35);
+  padding-top: 22px;
+}
+
+@media (min-width: 760px) {
+  .story-two-col {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.story-two-col p {
+  font-size: clamp(13.5px, 0.96vw, 15px);
+  line-height: 1.56;
+  color: rgba(251, 249, 239, 0.9);
+}
+
+.story-two-col p + p {
+  margin-top: 12px;
+}
+
+.story-quote-band {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px clamp(28px, 4vw, 60px);
+  padding-bottom: clamp(32px, 4vw, 52px);
+  border-bottom: 1px solid rgba(251, 249, 239, 0.35);
+  margin-bottom: clamp(32px, 4vw, 52px);
+  align-items: end;
+}
+
+@media (min-width: 900px) {
+  .story-quote-band {
+    grid-template-columns: 5fr 7fr;
+  }
+}
+
+.story-pull-quote {
+  font-family: var(--font-serif);
+  font-size: clamp(22px, 2.3vw, 34px);
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--cream);
+}
+
+.story-timeline-cols {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px var(--g);
+}
+
+@media (min-width: 900px) {
+  .story-timeline-cols {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0 var(--g);
+  }
+}
+
+.story-timeline-col {
+  border-left: 1px solid rgba(251, 249, 239, 0.38);
+  padding-left: clamp(14px, 1.5vw, 22px);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.story-timeline-img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--surface);
+  border-radius: 0;
+}
+
+.story-timeline-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.story-timeline-col p {
+  font-size: clamp(13px, 0.94vw, 14.5px);
+  line-height: 1.54;
+  color: rgba(251, 249, 239, 0.88);
+}
+
+.story-cellar-pair {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(28px, 4vw, 56px);
+  align-items: start;
+}
+
+@media (min-width: 960px) {
+  .story-cellar-pair {
+    grid-template-columns: 7fr 5fr;
+  }
+}
+
+.story-photo-stack {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+.story-index-pair {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px 28px;
+  margin-top: 28px;
+}
+
+@media (min-width: 680px) {
+  .story-index-pair {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.story-quad-wrap {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: clamp(32px, 4.2vw, 56px);
+  height: 100%;
+}
+
+.story-quad-lead {
+  font-family: var(--font-sans);
+  font-size: clamp(24px, 2.5vw, 38px);
+  font-weight: 400;
+  line-height: 1.16;
+  letter-spacing: -0.025em;
+  color: var(--cream);
+  max-width: 26ch;
+}
+
+.story-quad-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(28px, 3.6vw, 48px) clamp(28px, 4.2vw, 60px);
+}
+
+@media (min-width: 720px) {
+  .story-quad-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.story-quad-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.story-quad-title {
+  font-family: var(--font-sans);
+  font-size: clamp(14.5px, 1.08vw, 16.5px);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--cream);
+}
+
+.story-quad-body {
+  font-family: var(--font-sans);
+  font-size: clamp(13.5px, 0.96vw, 15px);
+  line-height: 1.54;
+  color: rgba(251, 249, 239, 0.86);
+}
+
+.story-poster-spread {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: clamp(56px, 8vw, 128px);
+}
+
+.story-poster-cols {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px clamp(28px, 3.8vw, 60px);
+}
+
+@media (min-width: 860px) {
+  .story-poster-cols {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.story-poster-cols p {
+  font-family: var(--font-sans);
+  font-size: clamp(14px, 1.05vw, 16px);
+  font-weight: 400;
+  line-height: 1.48;
+  color: rgba(251, 249, 239, 0.92);
+}
+
+.story-poster-lower {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+@media (min-width: 720px) {
+  .story-poster-lower {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: end;
+    gap: 24px;
+  }
+}
+
+.story-poster-vert {
+  font-family: var(--font-sans);
+  font-size: clamp(11.5px, 0.92vw, 13.5px);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  color: rgba(251, 249, 239, 0.78);
+}
+
+@media (min-width: 720px) {
+  .story-poster-vert {
+    justify-self: start;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+  }
+}
+
+.story-poster-names {
+  font-family: var(--font-sans);
+  font-size: clamp(34px, 5vw, 70px);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: var(--cream);
+  text-align: left;
+}
+
+@media (min-width: 720px) {
+  .story-poster-names {
+    text-align: center;
+  }
+}
+
+.story-stagger-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(22px, 2.8vw, 34px);
+}
+
+.story-stagger-quote {
+  font-family: 'Barlow Condensed', var(--font-sans);
+  font-size: clamp(34px, 3.85vw, 56px);
+  font-weight: 700;
+  line-height: 0.94;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  color: #FFFFFF;
+}
+
+.story-stagger-indent {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(18px, 2.2vw, 28px);
+}
+
+@media (min-width: 720px) {
+  .story-stagger-indent {
+    margin-left: clamp(48px, 24%, 190px);
+  }
+}
+
+.story-stagger-lead {
+  font-family: var(--font-sans);
+  font-size: clamp(17px, 1.38vw, 22px);
+  font-weight: 400;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  color: #FFFFFF;
+}
+
+.story-stagger-cols {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px 26px;
+}
+
+@media (min-width: 640px) {
+  .story-stagger-cols {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.story-stagger-cols p {
+  font-family: var(--font-sans);
+  font-size: clamp(12.5px, 0.88vw, 13.8px);
+  font-weight: 400;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* =========================================================
+   8. SLIDE-OVER TAKEAWAY BAG DRAWER & MOBILE NAV SHEET
+   ========================================================= */
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  background: rgba(20, 14, 11, 0.78);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.drawer-backdrop[hidden] {
+  display: none;
+}
+
+.drawer {
+  width: min(440px, 100vw);
+  height: 100%;
+  background: var(--void);
+  border-left: var(--rule-ui);
+  display: flex;
+  flex-direction: column;
+  padding: 28px;
+  overflow-y: auto;
+}
+
+.drawer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 18px;
+  border-bottom: var(--rule-ui);
+}
+
+.drawer-items {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  padding: 12px 0;
+}
+
+.bag-item {
+  padding: 16px 0;
+  border-bottom: var(--rule-data);
+  display: grid;
+  grid-template-columns: 64px 1fr auto;
+  gap: 14px;
+  align-items: center;
+}
+
+.bag-thumb {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.qty-ctrl {
+  display: inline-flex;
+  align-items: center;
+  border: var(--rule-data);
+  border-radius: 4px;
+}
+
+.qty-btn {
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--cream);
+  font-weight: 700;
+}
+
+.qty-val {
+  min-width: 28px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.menu-sheet {
+  position: fixed;
+  inset: 0;
+  z-index: 150;
+  background: var(--void);
+  padding: 20px var(--m) 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.menu-sheet[hidden] {
+  display: none;
+}
+
+.menu-sheet-links {
+  display: flex;
+  flex-direction: column;
+  border-top: var(--rule-ui);
+}
+
+.menu-sheet-links a {
+  padding: 20px 0;
+  border-bottom: var(--rule-data);
+  font-family: var(--font-serif);
+  font-size: 32px;
+  color: var(--cream);
+}
+
+/* =========================================================
+   9. QUIET EDITORIAL FOOTER
+   ========================================================= */
+.site-footer {
+  background: var(--paper);
+  color: var(--ink);
+  padding: clamp(44px, 5vw, 72px) var(--m) 28px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px var(--g);
+  padding-bottom: 40px;
+  border-bottom: var(--rule-data);
+}
+
+@media (min-width: 900px) {
+  .footer-grid {
+    grid-template-columns: 5fr 4fr 3fr;
+  }
+}
+
+.footer-nav li {
+  border-bottom: var(--rule-data);
+}
+
+.footer-nav a,
+.footer-nav button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 42px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.footer-nav a:hover,
+.footer-nav button:hover {
+  color: var(--ink-2);
+}
+
+.footer-base {
+  padding-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 12.5px;
+  color: var(--ink-2);
+}
+
+.scroll-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  z-index: 95;
+  pointer-events: none;
+  transform-origin: 0% 50%;
+  transform: scaleX(0);
+  background: rgba(251, 249, 239, 0.56);
+}
+
+html.on-home-route .scroll-progress-bar {
+  background: #8F7E63;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-progress-bar {
+    display: none;
+  }
+}
+</style>
+</head>
+<body>
+<div class="scroll-progress-bar" id="scroll-progress-bar" aria-hidden="true"></div>
+<a class="skip-link" href="#main" data-skip>Skip to content</a>
+
+<header class="top-bar" id="top-bar">
+  <a class="logo" href="#/" aria-label="Casa Malta Barcelona, home"><span>CASA</span> <em>Malta</em></a>
+  <nav class="main-nav" aria-label="Primary">
+    <a href="#/" data-nav="home">HOME</a>
+    <a href="#/releases" data-nav="releases">RELEASES</a>
+    <a href="#/production" data-nav="production">PRODUCTION</a>
+    <a href="#/workshop" data-nav="workshop">WORKSHOP</a>
+    <a href="#/visit" data-nav="visit">BAR &amp; VISIT</a>
+  </nav>
+  <div class="nav-actions">
+    <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu-sheet">MENU</button>
+    <button type="button" class="bag-cta" id="bag-btn">ORDER CASE <span class="tnum" id="bag-count">(0)</span></button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1"></main>
+
+<footer class="site-footer" id="site-footer">
+  <div class="footer-grid">
+    <div>
+      <a class="logo" href="#/" aria-label="Casa Malta Barcelona, home"><span>CASA</span> <em>Malta</em></a>
+      <p style="margin-top:14px;max-width:42ch;color:var(--ink-2);font-size:14.5px">
+        Barcelona craft beer showcase celebrating Spanish Inedit Damm and Karrota Eight Flowers IPA—spanning our copper brewing workshop, automated bottling line, slatted crate packing, and chilled walnut bar display.
+      </p>
+    </div>
+    <div style="font-size:14px;color:var(--ink-2);display:flex;flex-direction:column;gap:8px">
+      <p style="font-size:12px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--blush)">Taproom &amp; Brewery Hours</p>
+      <p>Carrer de Pujades 118, Poblenou, 08005 Barcelona</p>
+      <p>Wednesday – Sunday · 16:00 to 23:30</p>
+      <p>Guided production line &amp; workshop tours at 17:00 &amp; 19:00</p>
+    </div>
+    <ul class="footer-nav">
+      <li><a href="#/releases">Bottles &amp; Packs <span>→</span></a></li>
+      <li><a href="#/production">Production Line &amp; Packing <span>→</span></a></li>
+      <li><a href="#/workshop">Brewing Workshop &amp; Bar <span>→</span></a></li>
+      <li><a href="#/visit">Book a Bar Tasting <span>→</span></a></li>
+      <li><button type="button" id="footer-copy-email">Copy Trade &amp; Bar Email <span>↗</span></button></li>
+    </ul>
+  </div>
+  <div class="footer-base">
+    <span>Casa Malta Barcelona · Inedit Damm &amp; Karrota Eight Flowers IPA</span>
+    <span id="footer-copy-status" aria-live="polite">cellar@casamalta.es</span>
+  </div>
+</footer>
+
+<!-- Mobile Navigation Sheet -->
+<div class="menu-sheet" id="menu-sheet" role="dialog" aria-modal="true" aria-labelledby="menu-sheet-title" hidden>
+  <div style="display:flex;align-items:center;justify-content:space-between">
+    <span class="logo"><span>CASA</span> <em>Malta</em></span>
+    <button type="button" class="btn-outline" id="menu-close-btn">CLOSE</button>
+  </div>
+  <h2 class="sr-only" id="menu-sheet-title">Navigation</h2>
+  <nav class="menu-sheet-links" aria-label="Mobile navigation">
+    <a href="#/">Home</a>
+    <a href="#/releases">Bottles &amp; Packs</a>
+    <a href="#/production">Production &amp; Packing</a>
+    <a href="#/workshop">Workshop &amp; Bar</a>
+    <a href="#/visit">Book a Tasting</a>
+  </nav>
+  <p style="font-size:13px;color:var(--ink-2)">Carrer de Pujades 118, Poblenou, Barcelona · Wed–Sun 16:00–23:30</p>
+</div>
+
+<!-- Slide-Over Case Order Drawer -->
+<div class="drawer-backdrop" id="bag-backdrop" hidden>
+  <aside class="drawer" id="bag-drawer" role="dialog" aria-modal="true" aria-labelledby="bag-title">
+    <div class="drawer-head">
+      <div>
+        <p style="font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink-2)">Brewery Dispatch &amp; Bar Pickup</p>
+        <h2 class="t-h3" id="bag-title">Your Case Order</h2>
+      </div>
+      <button type="button" class="btn-outline" id="bag-close-btn" style="min-height:38px;padding:0 14px">CLOSE</button>
+    </div>
+    <div id="bag-content" style="display:flex;flex-direction:column;flex:1 1 auto"></div>
+  </aside>
+</div>
+
+<p class="sr-only" id="route-announcer" aria-live="polite" aria-atomic="true"></p>
+
+<script type="module">
+import {
+  initGlobalMotion,
+  choreographRoute,
+  animateDishFilterCards,
+  animateDrawerOpen,
+  animateDrawerClose,
+  animateMenuSheetOpen,
+  animateMenuSheetClose,
+  animateConfirmCard
+} from "./src/motion.ts";
+
+(() => {
+  "use strict";
+
+  const PHOTOS = {
+    inedit: "./src/assets/images/inedit_damm_bottle_1797035565818.jpg",
+    karrota: "./src/assets/images/karrota_eight_flowers_ipa_1797035565800.jpg",
+    signatures: "./src/assets/images/spanish_brewing_signatures_1797036165620.jpg",
+    production: "./src/assets/images/brewery_production_line_1797035567165.jpg",
+    workshop: "./src/assets/images/brewing_workshop_craft_1797035568642.jpg",
+    packing: "./src/assets/images/finished_product_packing_1797035570474.jpg",
+    bar: "./src/assets/images/bar_display_counter_1797035570004.jpg"
+  };
+
+  const RELEASES = [
+    {
+      slug: "inedit-damm-750",
+      name: "Inedit Damm 750ml Gastronomy Bottle",
+      category: "INEDIT DAMM",
+      meta: "4.8% ABV · Barley & Wheat Coupage · 750ml",
+      price: 14,
+      featured: true,
+      img: PHOTOS.inedit,
+      alt: "Chilled matte-black 750ml Inedit Damm Spanish gourmet wheat beer bottle beside a stemmed white-wine glass filled with pale hazy golden beer, orange peel and coriander seeds on oiled walnut wood",
+      short: "Barcelona's iconic coupage of malted barley and wheat brewed with coriander, sweet orange peel, and liquorice for gastronomic table service.",
+      details: "Originally conceived in Barcelona by Damm's master brewers alongside world-renowned sommeliers to accompany haute Mediterranean cuisine. Refermented for fine carbonic silkiness and presented in UV-shielded matte-black 750ml sharing glass.",
+      prep: [
+        "Coupage of Spanish barley malt & unmalted wheat (4.8% ABV)",
+        "Aromatised with Mediterranean orange peel, coriander & liquorice",
+        "Serve chilled at 4–6°C in a white-wine glass, rested in an ice bucket"
+      ],
+      pairing: "Bar Display Service · Brushed Steel Ice Bucket & Crystal Stem"
+    },
+    {
+      slug: "karrota-eight-flowers-ipa",
+      name: "Karrota Eight Flowers IPA 330ml",
+      category: "KARROTA IPA",
+      meta: "6.2% ABV · 55 IBU · Botanical Craft IPA",
+      price: 6,
+      featured: true,
+      img: PHOTOS.karrota,
+      alt: "Amber glass bottle of Karrota Eight Flowers Spanish craft IPA with cream botanical label beside a stemmed tulip glass filled with luminous golden-amber IPA surrounded by dried flowers and green hop cones",
+      short: "Small-batch Spanish craft India Pale Ale layered with an aromatic eight-flower botanical infusion and double dry-hopped citrus cones.",
+      details: "Brewed in our Poblenou copper workshop using pale Iberian barley, oat flakes, and a slow cold-whirlpool maceration of eight Mediterranean blossoms—chamomile, orange blossom, hibiscus, elderflower, lavender, jasmine, calendula, and wild rosemary flower.",
+      prep: [
+        "6.2% ABV · 55 IBU balanced resinous & floral bitterness",
+        "Whole-cone Cascade, Citra & Mosaic dry-hopped for 7 days",
+        "Pour at 6–8°C into a flared tulip glass to lift botanical aromatics"
+      ],
+      pairing: "Workshop Draft & Backlit Oak Bottle Wall · Cold-Chain Stored"
+    },
+    {
+      slug: "inedit-pine-crate-4",
+      name: "Inedit Damm 4-Bottle Pinewood Crate",
+      category: "PACKS & BAR SETS",
+      meta: "4 × 750ml · Slatted Spanish Pine Crate",
+      price: 54,
+      featured: true,
+      img: PHOTOS.packing,
+      alt: "Four matte-black 750ml Spanish gourmet wheat beer bottles packed vertically inside a slatted natural pinewood crate beside a six-pack botanical IPA carton and brass lot stamp",
+      short: "Finished dispatch case holding four matte-black 750ml Inedit Damm sharing bottles inside a slatted pinewood crate with vertical dividers.",
+      details: "Packed straight from our finished-goods table in Barcelona. Each vertical wooden divider shields the matte-black glass coating in transit and turns directly into a back-bar or dining room presentation crate.",
+      prep: [
+        "Four 750ml matte-black bottles from the same bottling run",
+        "FSC-certified slatted pinewood box with brass-stamped lot tag",
+        "Shock-buffered outer kraft carton included for courier shipping"
+      ],
+      pairing: "Finished Product Packing · Ready for Cellar or Bar Display"
+    },
+    {
+      slug: "karrota-botanical-6pack",
+      name: "Karrota Eight Flowers 6-Pack Gift Carton",
+      category: "PACKS & BAR SETS",
+      meta: "6 × 330ml · Embossed Botanical Carrier",
+      price: 34,
+      featured: true,
+      img: PHOTOS.packing,
+      alt: "Heavy cream paperboard six-pack carrier carton filled with amber Karrota Eight Flowers botanical IPA bottles on a sunlit oak packing workbench",
+      short: "Six amber 330ml bottles of Karrota Eight Flowers IPA packed into our heavy-stock cream botanical carrier straight off the bottling line.",
+      details: "Designed for both retail shelving and chilled bar back-stock. Each 6-pack carton features rigid internal cardboard dividers, embossed botanical artwork, and a hand-inked batch date stamped at the packing bench.",
+      prep: [
+        "Six cold-filled 330ml amber bottles (< 25 ppb dissolved oxygen)",
+        "420gsm textured cream board carrier with die-cut carry handle",
+        "Batch-numbered and dated on the Poblenou packing floor"
+      ],
+      pairing: "Cold-Stored Takeaway · Best Enjoyed Within 120 Days of Bottling"
+    },
+    {
+      slug: "production-line-dual-flight",
+      name: "Fresh-Off-Line Dual Brewery Case",
+      category: "INEDIT DAMM",
+      meta: "2 × Inedit 750ml + 4 × Karrota 330ml",
+      price: 48,
+      featured: true,
+      img: PHOTOS.production,
+      alt: "Gleaming stainless steel rotary filling and capping production line in Barcelona carrying rows of matte-black 750ml bottles and amber craft IPA bottles",
+      short: "Direct-from-line pairing crate uniting two matte-black Inedit Damm 750ml bottles and four Karrota Eight Flowers IPA bottles filled within 48 hours.",
+      details: "Pulled directly after optical fill-level inspection and automated crown capping on Line B-42. Ideal for comparing Barcelona's silky gastronomic wheat coupage side by side with Karrota's bright floral hop profile.",
+      prep: [
+        "Pulled directly from Line B-42 post-capping inspection belt",
+        "Includes printed brewhouse batch sheet & serving temperature guide",
+        "Packed in reinforced six-cell corrugated dispatch box"
+      ],
+      pairing: "Dual Tasting Sequence · Start at 5°C Inedit, Finish at 7°C Karrota"
+    },
+    {
+      slug: "bar-display-service-set",
+      name: "Barcelona Bar Display & Glassware Kit",
+      category: "PACKS & BAR SETS",
+      meta: "Steel Ice Bucket · 2 Wine & 2 Tulip Stems",
+      price: 78,
+      featured: true,
+      img: PHOTOS.bar,
+      alt: "Sunlit Barcelona walnut bar counter displaying matte-black 750ml Inedit Damm bottles in brushed stainless steel ice buckets, backlit golden amber IPA bottles on oak shelving, and brass draught taps",
+      short: "Our signature bar counter presentation set—brushed stainless ice bucket for 750ml Inedit bottles paired with two white-wine stems and two IPA tulips.",
+      details: "Modeled directly on the Poblenou tasting counter. Keeps Inedit Damm resting cleanly at 4–6°C on the table while giving Karrota Eight Flowers IPA the exact chimney taper needed to concentrate blossom and citrus-hop aromatics.",
+      prep: [
+        "Heavy-gauge brushed stainless steel table ice bucket (holds 2 × 750ml)",
+        "Two thin-rimmed crystal white-wine glasses for Inedit Damm",
+        "Two stemmed craft tulip glasses calibrated for Karrota Eight Flowers IPA"
+      ],
+      pairing: "Bar Counter Display · Hospitality & Home Tasting Standard"
+    }
+  ];
+
+  const STAGES = [
+    {
+      id: "workshop",
+      code: "01",
+      name: "Brewing Workshop & Botanical Room",
+      kicker: "WORKSHOP · COPPER MASH & EIGHT-FLOWER INFUSION",
+      metric: "20 HL Copper · 8 Blossoms",
+      img: PHOTOS.workshop,
+      alt: "Two Spanish brewmasters in linen aprons inspecting fresh green hop cones, barley malt and jars of dried botanical flowers beside copper mash tuns",
+      summary: "Every batch begins by hand at the oak sorting bench inside our Poblenou workshop—milling Spanish barley malt and unmalted wheat for Inedit's silky coupage while weighing whole-cone hops and eight sun-dried flowers for Karrota IPA.",
+      specs: [
+        { label: "Brewhouse Vessels", value: "Dual Copper Mash & Lauter Tuns" },
+        { label: "Botanical Charge", value: "8 Dried Flowers + Citrus Peel" },
+        { label: "Fermentation", value: "14–21 Days Temperature-Controlled" }
+      ]
+    },
+    {
+      id: "production-line",
+      code: "02",
+      name: "Automated Bottling Production Line",
+      kicker: "PRODUCTION LINE · LINE B-42 ROTARY FILLER",
+      metric: "12,000 BPH · <25 ppb O₂",
+      img: PHOTOS.production,
+      alt: "Automated Spanish brewery bottling production line with rows of matte-black 750ml bottles and amber craft IPA bottles moving along stainless steel conveyors",
+      summary: "Bright conditioned beer transfers under CO₂ counter-pressure directly to our stainless steel rotary filler. Dual-changeover rails handle both matte-black 750ml Inedit Damm sharing bottles and 330ml amber Karrota IPA glass with laser fill-level verification.",
+      specs: [
+        { label: "Filling Tech", value: "CO₂ Purged Rotary Counter-Pressure" },
+        { label: "Bottle Formats", value: "750ml Matte-Black & 330ml Amber" },
+        { label: "Quality Gate", value: "Optical Level & Torque Seal Check" }
+      ]
+    },
+    {
+      id: "packing",
+      code: "03",
+      name: "Finished Product Packing & Crating",
+      kicker: "PACKING FLOOR · SLATTED PINE & BOTANICAL CARTONS",
+      metric: "4-Bottle Pine · 6-Pack Board",
+      img: PHOTOS.packing,
+      alt: "Finished Spanish beer product packing on an oak dispatch table showing matte-black 750ml bottles in slatted pinewood crates and cream six-pack botanical IPA carriers",
+      summary: "Once labelled and inspected, bottles move to the finishing floor. Inedit Damm 750ml bottles are slotted into vertical slatted pinewood presentation crates, while Karrota Eight Flowers IPA is nested into 420gsm cream six-pack carriers and brass-stamped by lot number.",
+      specs: [
+        { label: "Inedit Packing", value: "4 × 750ml Slatted Pinewood Crate" },
+        { label: "Karrota Packing", value: "6 × 330ml Embossed Cream Carrier" },
+        { label: "Traceability", value: "Hand-Inked Brass Lot & Date Stamp" }
+      ]
+    },
+    {
+      id: "bar-display",
+      code: "04",
+      name: "Chilled Bar Display & Glassware Ritual",
+      kicker: "BAR DISPLAY · WALNUT COUNTER & BACKLIT OAK",
+      metric: "4–6°C Ice · 6–8°C Draught",
+      img: PHOTOS.bar,
+      alt: "Sunlit Barcelona beer bar counter showing matte-black 750ml Inedit Damm bottles in brushed steel ice buckets, backlit amber IPA shelves, and brass draught taps",
+      summary: "At our sunlit Barcelona bar, presentation completes the brew. Matte-black 750ml Inedit Damm bottles rest visibly in brushed steel ice buckets right along the walnut pass, while backlit oak shelving illuminates Karrota's botanical amber glass beside calibrated brass draught taps.",
+      specs: [
+        { label: "Inedit Service", value: "4–6°C Ice Bucket · White-Wine Glass" },
+        { label: "Karrota Service", value: "6–8°C Brass Tap · Stemmed Tulip" },
+        { label: "Back-Bar Display", value: "UV-Safe Warm Backlit Oak Library" }
+      ]
+    }
+  ];
+
+  const state = {
+    homeCategory: "ALL",
+    menuCategory: "ALL",
+    menuSearch: "",
+    stageIdx: 0,
+    bag: []
+  };
+
+  const mainEl = document.getElementById("main");
+  const announcerEl = document.getElementById("route-announcer");
+  const bagBackdrop = document.getElementById("bag-backdrop");
+  const bagContent = document.getElementById("bag-content");
+  const bagCountEl = document.getElementById("bag-count");
+  const menuSheet = document.getElementById("menu-sheet");
+
+  function h(tag, attrs = {}, children = []) {
+    const el = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs)) {
+      if (v === null || v === undefined) continue;
+      if (k === "class") el.className = v;
+      else if (k === "hidden") el.hidden = Boolean(v);
+      else el.setAttribute(k, String(v));
+    }
+    const list = Array.isArray(children) ? children : [children];
+    for (const c of list) {
+      if (c === null || c === undefined) continue;
+      el.appendChild(typeof c === "string" || typeof c === "number" ? document.createTextNode(String(c)) : c);
+    }
+    return el;
+  }
+
+  function makePhoto(src, alt, label, cls = "") {
+    const wrap = h("div", { class: `photo-fallback ${cls}`, "data-fallback": label });
+    const img = h("img", {
+      src,
+      alt,
+      loading: "eager",
+      decoding: "async",
+      referrerpolicy: "no-referrer"
+    });
+    img.addEventListener("error", () => wrap.classList.add("is-missing"), { once: true });
+    wrap.appendChild(img);
+    return wrap;
+  }
+
+  /* ---------- Case Order Drawer Logic ---------- */
+  function syncBagCount() {
+    const totalQty = state.bag.reduce((sum, item) => sum + item.qty, 0);
+    bagCountEl.textContent = `(${totalQty})`;
+  }
+
+  function addToBag(slug) {
+    const item = RELEASES.find((d) => d.slug === slug);
+    if (!item) return;
+    const existing = state.bag.find((i) => i.slug === slug);
+    if (existing) existing.qty += 1;
+    else state.bag.push({ slug: item.slug, name: item.name, price: item.price, img: item.img, qty: 1 });
+    syncBagCount();
+    openBag();
+  }
+
+  function renderBag(confirmedRef = null) {
+    bagContent.innerHTML = "";
+
+    if (confirmedRef) {
+      const box = h("div", { class: "confirm-card", style: "margin-top:24px" }, [
+        h("p", { style: "font-size:11.5px;letter-spacing:0.14em;text-transform:uppercase;color:var(--blush)" }, "Dispatch Confirmed"),
+        h("h3", { class: "t-h3" }, `Order ${confirmedRef}`),
+        h("p", { style: "font-size:14.5px;color:var(--ink-2)" }, "Your bottles and crates are queued on the Poblenou packing bench for chilled bar pickup or Barcelona courier dispatch."),
+        h("button", { type: "button", class: "btn", style: "margin-top:8px" }, "DONE")
+      ]);
+      box.querySelector("button").addEventListener("click", () => closeBag());
+      bagContent.appendChild(box);
+      animateConfirmCard(box);
+      return;
+    }
+
+    if (state.bag.length === 0) {
+      bagContent.appendChild(h("div", { style: "padding:48px 0;display:flex;flex-direction:column;gap:16px" }, [
+        h("p", { style: "color:var(--ink-2)" }, "Your brewery order case is currently empty."),
+        h("a", { class: "btn", href: "#/releases" }, "BROWSE BOTTLES & PACKS")
+      ]));
+      bagContent.querySelector("a").addEventListener("click", () => closeBag());
+      return;
+    }
+
+    const list = h("div", { class: "drawer-items" });
+    state.bag.forEach((item) => {
+      const dec = h("button", { type: "button", class: "qty-btn", "aria-label": `Decrease ${item.name}` }, "−");
+      const inc = h("button", { type: "button", class: "qty-btn", "aria-label": `Increase ${item.name}` }, "+");
+      dec.addEventListener("click", () => {
+        item.qty -= 1;
+        if (item.qty <= 0) state.bag = state.bag.filter((x) => x.slug !== item.slug);
+        syncBagCount();
+        renderBag();
+      });
+      inc.addEventListener("click", () => {
+        item.qty += 1;
+        syncBagCount();
+        renderBag();
+      });
+
+      list.appendChild(h("div", { class: "bag-item" }, [
+        h("img", { class: "bag-thumb", src: item.img, alt: item.name, referrerpolicy: "no-referrer" }),
+        h("div", { style: "display:flex;flex-direction:column;gap:4px" }, [
+          h("strong", { style: "font-family:var(--font-serif);font-size:16px;font-weight:500" }, item.name),
+          h("span", { class: "tnum", style: "font-size:13px;color:var(--blush)" }, `€${item.price * item.qty}`)
+        ]),
+        h("div", { class: "qty-ctrl" }, [dec, h("span", { class: "qty-val tnum" }, String(item.qty)), inc])
+      ]));
+    });
+
+    const subtotal = state.bag.reduce((s, i) => s + i.price * i.qty, 0);
+    const nameIn = h("input", { class: "input", type: "text", placeholder: "Your name or bar account", required: "true" });
+    const phoneIn = h("input", { class: "input", type: "tel", placeholder: "Mobile phone (+34 ...)", required: "true" });
+    const errP = h("p", { class: "err-msg", hidden: true }, "Please enter your name and phone number.");
+
+    const form = h("form", { style: "margin-top:20px;padding-top:20px;border-top:var(--rule-ui);display:flex;flex-direction:column;gap:14px" }, [
+      h("div", { style: "display:flex;justify-content:space-between;align-items:baseline" }, [
+        h("span", { style: "font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:var(--ink-2)" }, "Case Subtotal"),
+        h("strong", { class: "tnum", style: "font-size:22px;color:var(--blush)" }, `€${subtotal.toFixed(2)}`)
+      ]),
+      nameIn,
+      phoneIn,
+      errP,
+      h("button", { type: "submit", class: "btn" }, `CONFIRM CASE · €${subtotal.toFixed(2)}`)
+    ]);
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      if (!nameIn.value.trim() || phoneIn.value.trim().length < 6) {
+        errP.hidden = false;
+        return;
+      }
+      state.bag = [];
+      syncBagCount();
+      renderBag(`#BCN-${Math.floor(1000 + Math.random() * 8999)}`);
+    });
+
+    bagContent.append(list, form);
+  }
+
+  const bagDrawer = document.getElementById("bag-drawer");
+
+  function openBag() {
+    renderBag();
+    bagBackdrop.hidden = false;
+    document.documentElement.style.overflow = "hidden";
+    animateDrawerOpen(bagBackdrop, bagDrawer);
+    document.getElementById("bag-close-btn").focus();
+  }
+
+  function closeBag() {
+    if (bagBackdrop.hidden) return;
+    animateDrawerClose(bagBackdrop, bagDrawer, () => {
+      bagBackdrop.hidden = true;
+      document.documentElement.style.overflow = "";
+    });
+  }
+
+  document.getElementById("bag-btn").addEventListener("click", openBag);
+  document.getElementById("bag-close-btn").addEventListener("click", closeBag);
+  bagBackdrop.addEventListener("click", (e) => { if (e.target === bagBackdrop) closeBag(); });
+
+  /* ---------- Release Card Builder ---------- */
+  function buildReleaseCard(d, showKicker = true) {
+    const mediaLink = h("a", { class: "dish-media", href: `#/release/${d.slug}`, "aria-label": d.name }, [
+      makePhoto(d.img, d.alt, d.name, "dish-media-fill")
+    ]);
+    mediaLink.firstChild.style.width = "100%";
+    mediaLink.firstChild.style.height = "100%";
+
+    const addBtn = h("button", { type: "button", class: "dish-add-btn" }, "ADD TO CASE");
+    addBtn.addEventListener("click", () => addToBag(d.slug));
+
+    return h("article", { class: "dish-card" }, [
+      mediaLink,
+      h("div", { class: "dish-body" }, [
+        showKicker ? h("p", { class: "dish-kicker" }, `${d.category} · ${d.meta}`) : null,
+        h("div", { class: "dish-head-line" }, [
+          h("h3", { class: "dish-name" }, h("a", { href: `#/release/${d.slug}` }, d.name)),
+          h("span", { class: "dish-price tnum" }, `€${d.price}`)
+        ]),
+        h("p", { class: "dish-desc" }, d.short),
+        h("div", { class: "dish-foot" }, [
+          h("a", { class: "tlink", href: `#/release/${d.slug}` }, "SPECS & TASTING →"),
+          addBtn
+        ])
+      ])
+    ]);
+  }
+
+  /* ---------- Home Page (#/) ---------- */
+  function renderHome() {
+    const page = h("div", { class: "page", "data-route": "home", id: "page-home" });
+
+    // 1. Hero — Staggered 6-Frame Showcase (Inedit, Karrota, Production Line, Workshop, Packing, Bar Display)
+    const heroStrip = h("div", { class: "hero-strip" }, [
+      h("a", { class: "hero-card hero-card--1", href: "#/workshop", "aria-label": "Spanish Craft Brewing Workshop" },
+        makePhoto(PHOTOS.workshop, "Two Spanish brewmasters inspecting green hop cones and dried blossoms beside copper mash tuns", "Brewing Workshop")
+      ),
+      h("a", { class: "hero-card hero-card--2", href: "#/release/karrota-eight-flowers-ipa", "aria-label": "Karrota Eight Flowers IPA" },
+        makePhoto(PHOTOS.karrota, "Karrota Eight Flowers Spanish craft IPA amber bottle beside tulip glass and dried blossoms", "Karrota Eight Flowers IPA")
+      ),
+      h("a", { class: "hero-card hero-card--3", href: "#/release/inedit-damm-750", "aria-label": "Inedit Damm 750ml Gastronomy Bottle" },
+        makePhoto(PHOTOS.inedit, "Chilled matte-black 750ml Inedit Damm bottle beside golden wheat beer in a crystal wine glass", "Inedit Damm 750ml")
+      ),
+      h("a", { class: "hero-card hero-card--4", href: "#/production", "aria-label": "Barcelona Bottling Production Line" },
+        makePhoto(PHOTOS.production, "Automated stainless-steel bottling production line carrying matte-black and amber beer bottles", "Production Line")
+      ),
+      h("a", { class: "hero-card hero-card--5", href: "#/release/inedit-pine-crate-4", "aria-label": "Finished Product Packing & Pinewood Crates" },
+        makePhoto(PHOTOS.packing, "Finished matte-black 750ml bottles packed in slatted pine crates and botanical six-pack cartons", "Finished Packing")
+      ),
+      h("a", { class: "hero-card hero-card--6", href: "#/visit", "aria-label": "Chilled Bar Counter Display" },
+        makePhoto(PHOTOS.bar, "Sunlit Barcelona bar displaying matte-black bottles in steel ice buckets and amber IPA on backlit oak shelves", "Bar Display")
+      )
+    ]);
+
+    heroStrip.querySelectorAll(".photo-fallback").forEach((el) => {
+      el.style.width = "100%";
+      el.style.height = "100%";
+    });
+
+    page.appendChild(h("section", { class: "hero", id: "hero-sec", "aria-labelledby": "home-h1" },
+      h("div", { class: "hero-collage-wrap" }, [
+        h("p", { class: "hero-lead-note" }, "Poblenou, Barcelona · Spanish Brewing & Taproom Showcase — Inedit Damm & Karrota Eight Flowers IPA from copper workshop and bottling line to crate packing and chilled bar display."),
+        heroStrip,
+        h("div", { class: "hero-title-row" }, [
+          h("h1", { class: "hero-hl", id: "home-h1", tabindex: "-1" }, ["Inedit Damm &", h("br"), "Karrota Eight Flowers IPA"]),
+          h("div", { class: "hero-cta-row" }, [
+            h("a", { class: "hero-btn-dark", href: "#/visit" }, "BOOK BAR TASTING"),
+            h("a", { class: "hero-link-dark", href: "#/production" }, "VIEW PRODUCTION LINE →")
+          ])
+        ])
+      ])
+    ));
+
+    // 1B. Two-Card Editorial Poster Band (Workshop + Finished Packing & Dispatch)
+    const posterCardWorkshop = h("a", { class: "poster-card poster-card--photo", href: "#/workshop", "aria-label": "Barcelona Copper Brewing Workshop — Read the Craft Notes" }, [
+      h("img", { class: "poster-bg-img", src: PHOTOS.workshop, alt: "Spanish brewmasters examining hop cones, barley malt and botanical blossoms beside copper mash tuns", referrerpolicy: "no-referrer" }),
+      h("div", { class: "poster-photo-overlay" }, [
+        h("p", { class: "poster-photo-cap" }, "Inside our Poblenou copper workshop where Spanish barley-wheat coupage meets Karrota's eight-flower botanical maceration.")
+      ])
+    ]);
+
+    const posterCardPacking = h("a", { class: "poster-card poster-card--event", href: "#/production", "aria-label": "Finished Product Packing & Bottling Line" }, [
+      h("img", { class: "poster-bg-img", src: PHOTOS.packing, alt: "Finished matte-black 750ml bottles packed in slatted pinewood crates and cream six-pack cartons on an oak workbench", referrerpolicy: "no-referrer" }),
+      h("div", { class: "poster-event-overlay" }, [
+        h("div", { class: "poster-event-top" }, [
+          h("div", { class: "poster-event-top-row" }, [h("span", {}, "LINE B-42 · POBLENOU"), h("span", {}, "CASAMALTA.ES")]),
+          h("span", {}, "ROTARY FILLING, SLATTED PINE CRATES & 6-PACK BOARD")
+        ]),
+        h("div", { class: "poster-event-sides" }, [
+          h("span", { class: "poster-event-vert tnum" }, "INEDIT  750ML"),
+          h("span", { class: "poster-event-vert tnum" }, "KARROTA  330ML")
+        ]),
+        h("div", { class: "poster-event-bottom" }, [
+          h("span", { class: "poster-event-script" }, "line to crate"),
+          h("div", { class: "poster-event-title" }, ["FINISHED PACKING", h("br"), "& BAR DISPATCH"])
+        ])
+      ])
+    ]);
+
+    const posterSec = h("section", { class: "poster-band", "aria-label": "Workshop and finished packing dispatches" },
+      h("div", { class: "poster-triptych" }, [posterCardWorkshop, posterCardPacking])
+    );
+
+    // 1C. Editorial Magazine Profile Spread
+    const editorialCredits = [
+      ["Head Brewmaster & Coupage", "JORDI VIDAL"],
+      ["Botanicals & Karrota IPA", "MARINA SOLER"],
+      ["Production Line & Packing", "PAU RIERA"]
+    ].map(([role, person]) =>
+      h("div", { class: "editorial-credit" }, [
+        h("span", { class: "editorial-credit-role" }, role),
+        h("span", { class: "editorial-credit-name" }, person)
+      ])
+    );
+
+    const editorialSec = h("section", { class: "editorial-sec", "aria-label": "Brewhouse profile and production notes" },
+      h("div", { class: "editorial-wrap" }, [
+        h("div", { class: "editorial-top" }, [
+          h("div", { class: "editorial-lead-col" }, [
+            h("p", { class: "editorial-byline-name" }, "TWO SPANISH BREWING SIGNATURES"),
+            makePhoto(
+              PHOTOS.signatures,
+              "Side-by-side tasting of chilled matte-black 750ml Spanish gourmet wheat beer in a white-wine glass and amber 330ml botanical craft IPA in a tulip glass with barley, orange peel, coriander, hops, and dried blossoms on walnut wood",
+              "Inedit Damm & Karrota Eight Flowers IPA",
+              "editorial-lead-photo"
+            )
+          ]),
+          h("div", { class: "editorial-meta-stack" }, [
+            h("p", { class: "editorial-intro" }, "From Barcelona's celebrated gastronomic coupage INEDIT DAMM to the floral small-batch craft of KARROTA EIGHT FLOWERS IPA, Casa Malta traces every litre across four disciplined stages: copper workshop, stainless bottling line, finished crate packing, and chilled walnut bar display."),
+            ...editorialCredits
+          ])
+        ]),
+        h("div", {}, [
+          h("div", { class: "editorial-cols" }, [
+            h("div", { class: "editorial-col" }, [
+              h("p", {}, [
+                "Born in Barcelona to stand alongside fine Mediterranean cooking, ",
+                h("em", {}, "Inedit Damm"),
+                " blends malted Spanish barley with unmalted wheat, infusing sweet orange peel, whole coriander seed, and a whisper of liquorice into a creamy, fine-bubbled beer poured exclusively into stemmed white-wine glasses. Beside it in our Poblenou workshop sits ",
+                h("em", {}, "Karrota Eight Flowers IPA"),
+                "—a fragrant Spanish craft ale built around eight botanical blossoms and brisk citrus hops."
+              ]),
+              h("p", {}, "Before a single bottle reaches the tasting counter, both brews pass through a choreography of quiet precision. In the workshop, grain bills are inspected by hand and floral infusions are steeped at exact whirlpool temperatures so delicate petals never scorch.")
+            ]),
+            h("div", { class: "editorial-col" }, [
+              h("p", {}, "Down the corridor on Line B-42, gleaming stainless conveyors guide UV-shielded matte-black 750ml bottles and 330ml amber craft glass into a CO₂-purged rotary filler. Oxygen pickup stays below twenty-five parts per billion before crown caps lock in fresh aroma."),
+              h("p", {}, "On the finished-product packing floor, presentation is treated as an extension of the liquid itself. Matte-black Inedit Damm 750ml sharing bottles slide into hand-slatted Spanish pinewood crates with rigid vertical dividers, while Karrota Eight Flowers IPA nests into heavy 420gsm cream six-pack cartons stamped with brass batch ink.")
+            ]),
+            h("div", { class: "editorial-col" }, [
+              h("p", {}, "Finally, cases roll forward into the sunlit Poblenou bar display."),
+              h("p", {}, "Behind oiled walnut timber, backlit slatted oak shelves showcase amber Karrota bottles beside four polished brass draught taps calibrated to 6–8°C. Along the front pass, brushed stainless ice buckets chill matte-black Inedit 750ml bottles to 4–6°C—inviting every guest to see, pour, and compare Spain's finest gastronomic and botanical craft beers side by side.")
+            ])
+          ]),
+          h("p", { class: "editorial-folio tnum" }, "01 · WORKSHOP TO BAR DISPLAY")
+        ])
+      ])
+    );
+
+    // 2. Filterable Releases & Packing Sets Grid
+    const kitchenSec = h("section", { class: "kitchen-sec", "aria-labelledby": "kitchen-h2" });
+    const dishGrid = h("div", { class: "dish-grid" });
+    const cats = ["ALL", "INEDIT DAMM", "KARROTA IPA", "PACKS & BAR SETS"];
+    const filterBar = h("div", { class: "filter-bar", role: "group", "aria-label": "Filter releases and packs" });
+
+    function drawReleases(shouldAnimate = false) {
+      dishGrid.innerHTML = "";
+      const list = state.homeCategory === "ALL" ? RELEASES : RELEASES.filter((d) => d.category === state.homeCategory);
+      list.forEach((d) => dishGrid.appendChild(buildReleaseCard(d, false)));
+      filterBar.querySelectorAll("button").forEach((b) => {
+        b.setAttribute("aria-pressed", b.dataset.cat === state.homeCategory ? "true" : "false");
+      });
+      if (shouldAnimate) animateDishFilterCards(dishGrid);
+    }
+
+    cats.forEach((c) => {
+      const btn = h("button", { type: "button", class: "filter-btn", "data-cat": c, "aria-pressed": c === state.homeCategory ? "true" : "false" }, c);
+      btn.addEventListener("click", () => { state.homeCategory = c; drawReleases(true); });
+      filterBar.appendChild(btn);
+    });
+    drawReleases(false);
+
+    kitchenSec.append(
+      h("div", { class: "sec-head-split" }, [
+        h("div", {}, [
+          h("span", { class: "t-script" }, "fresh from line b-42 & packing floor"),
+          h("h2", { class: "t-h2", id: "kitchen-h2" }, ["Bottles, Crates & ", h("em", {}, "Bar Sets")])
+        ]),
+        h("a", { class: "tlink", href: "#/releases" }, "FULL CATALOGUE & SEARCH →")
+      ]),
+      filterBar,
+      dishGrid
+    );
+
+    // 3. Sharp-Cornered Two-Column Editorial Ritual Card
+    const ritualBody = h("p", { class: "ritual-body" },
+      "Great Spanish beer begins in the mash tun and finishes in the glass. For Inedit Damm, that means resting the matte-black 750ml bottle inside an ice bucket until 4–6°C and pouring half a crystal white-wine glass so Mediterranean orange peel, coriander, and soft wheat yeast open cleanly across the palate. For Karrota Eight Flowers IPA, it means keeping bottles cold-chained from our Poblenou rotary filler straight to backlit bar shelving, then pouring at 6–8°C into a stemmed tulip glass so chamomile, orange blossom, hibiscus, and whole-cone citrus hops lift with a fine velvety head. Every stage—copper workshop, automated production line, slatted crate packing, and bar presentation—serves that single moment of pour."
+    );
+
+    const diptychSec = h("section", { class: "diptych-sec", "aria-label": "The ritual of bottle and glass" },
+      h("div", { class: "diptych-frame" }, [
+        h("div", { class: "ritual-copy" }, [
+          h("div", { class: "ritual-head" }, [
+            h("h2", { class: "ritual-title" }, [
+              "The craft",
+              h("br"),
+              "of bottle",
+              h("br"),
+              "& glass."
+            ])
+          ]),
+          ritualBody
+        ]),
+        h("a", { class: "ritual-photo", href: "#/release/inedit-damm-750", "aria-label": "Inedit Damm 750ml Gastronomy Bottle" },
+          makePhoto(PHOTOS.inedit, "Chilled matte-black 750ml Inedit Damm bottle beside crystal wine glass filled with golden wheat beer on dark walnut", "Inedit Damm Service", "ritual-photo-fill")
+        )
+      ])
+    );
+
+    const ritualFill = diptychSec.querySelector(".ritual-photo-fill");
+    if (ritualFill) {
+      ritualFill.style.width = "100%";
+      ritualFill.style.height = "100%";
+    }
+
+    // 4. Displaying in the Bar — Wide Sunlit Bar Counter Section
+    const roomSec = h("section", { class: "room-sec", "aria-labelledby": "room-h2" },
+      h("div", { class: "room-grid" }, [
+        makePhoto(PHOTOS.bar, "Sunlit Barcelona bar displaying matte-black 750ml Inedit Damm bottles in brushed steel ice buckets, backlit amber Karrota IPA shelves, and brass draught taps", "Barcelona Bar Display", "room-photo"),
+        h("div", { class: "room-panel" }, [
+          h("div", {}, [
+            h("span", { class: "t-script" }, "displaying in the bar · poblenou"),
+            h("h2", { class: "t-h2", id: "room-h2" }, ["Chilled Bar ", h("em", {}, "Display")]),
+            h("p", { class: "t-lead", style: "margin-top:14px;font-size:16px" }, "Step up to our oiled walnut tasting bar where matte-black Inedit Damm 750ml bottles chill in brushed stainless ice buckets beside backlit amber rows of Karrota Eight Flowers IPA and four brass draught taps.")
+          ]),
+          h("dl", { class: "info-dl" }, [
+            h("div", { class: "info-dl-row" }, [h("dt", {}, "Inedit Display"), h("dd", {}, "750ml bottles in steel ice buckets · 4–6°C white-wine stems")]),
+            h("div", { class: "info-dl-row" }, [h("dt", {}, "Karrota Display"), h("dd", {}, "Backlit slatted oak bottle wall & brass draught taps · 6–8°C")]),
+            h("div", { class: "info-dl-row" }, [h("dt", {}, "Bar Hours"), h("dd", {}, "Wed–Sun · 16:00 to 23:30 · Carrer de Pujades 118, Barcelona")])
+          ]),
+          h("div", { style: "display:flex;flex-wrap:wrap;gap:14px;align-items:center" }, [
+            h("a", { class: "btn", href: "#/visit" }, "BOOK BAR TASTING"),
+            h("a", { class: "tlink", href: "#/production" }, "INSPECT PRODUCTION LINE →")
+          ])
+        ])
+      ])
+    );
+
+    // 5. Dialogue + Editorial Mosaic Collage (All 6 Showcase Pillars)
+    const makeTurn = (spk, line) => h("p", {}, [h("span", { class: "dialogue-spk" }, `${spk}:`), line]);
+
+    const collageDialogue = h("div", { class: "collage-dialogue" }, [
+      h("div", { class: "dialogue-col" }, [
+        makeTurn("JV", "Why showcase Inedit Damm and Karrota Eight Flowers IPA under one roof in Poblenou?"),
+        makeTurn("MS", "Because together they show the full span of modern Spanish brewing—Barcelona's refined barley-wheat gastronomic coupage alongside an expressive, small-batch botanical IPA."),
+        makeTurn("PR", "Even on Line B-42 you can see that contrast. One shift fills matte-black 750ml sharing glass for table ice buckets; the next fills 330ml amber craft bottles straight into botanical six-pack carriers."),
+        makeTurn("JV", "And both demand the exact same discipline on dissolved oxygen and cold storage.")
+      ]),
+      h("div", { class: "dialogue-col" }, [
+        makeTurn("MS", "With Karrota Eight Flowers, those eight blossoms—chamomile, orange blossom, hibiscus, elderflower, lavender, jasmine, calendula, and wild rosemary flower—are delicate. Gentle packing and cold display keep every petal bright."),
+        makeTurn("PR", "That is why our finished packing bench uses slatted pine crates for Inedit and heavy cream board dividers for Karrota before a single box reaches the bar."),
+        makeTurn("JV", "When guests sit at the walnut bar and see chilled black bottles in steel ice buckets beside golden tulip glasses glowing in late afternoon sun, the whole journey from workshop to glass clicks immediately."),
+        makeTurn("MS", "Two Spanish beers, four craft stages, one sunlit counter.")
+      ])
+    ]);
+
+    const collageSec = h("section", { class: "collage-sec", "aria-label": "From workshop and production line to bar display" }, [
+      collageDialogue,
+      h("div", { class: "collage-stage" }, [
+        h("a", { class: "col-tile col-tile--top", href: "#/release/inedit-damm-750", "aria-label": "Inedit Damm 750ml Bottle & Wine Glass" },
+          h("img", { src: PHOTOS.inedit, alt: "Matte-black 750ml Inedit Damm bottle beside crystal white-wine glass of hazy golden wheat beer", referrerpolicy: "no-referrer" })
+        ),
+        h("a", { class: "col-tile col-tile--apron", href: "#/workshop", "aria-label": "Spanish Craft Brewing Workshop" },
+          h("img", { src: PHOTOS.workshop, alt: "Two Spanish brewmasters examining fresh hops and dried blossoms beside copper mash tuns", referrerpolicy: "no-referrer" })
+        ),
+        h("a", { class: "col-tile col-tile--strip", href: "#/visit", "aria-label": "Displaying in the Barcelona Bar" },
+          h("img", { src: PHOTOS.bar, alt: "Wide view of the sunlit walnut bar counter with ice buckets, backlit amber IPA bottles and brass taps", referrerpolicy: "no-referrer" })
+        ),
+        h("a", { class: "col-tile col-tile--melt", href: "#/production", "aria-label": "Automated Bottling Production Line" }, [
+          h("img", { src: PHOTOS.production, alt: "Gleaming stainless steel rotary bottling production line carrying dark and amber beer bottles", referrerpolicy: "no-referrer" }),
+          h("div", { class: "col-melt-overlay" }, [
+            h("span", { class: "col-melt-title" }, ["LINE", h("br"), "B-42"]),
+            h("span", { class: "col-melt-sub" }, "Rotary filling, capping & optical QC")
+          ])
+        ]),
+        h("a", { class: "col-tile col-tile--main", href: "#/release/karrota-eight-flowers-ipa", "aria-label": "Karrota Eight Flowers Botanical IPA" }, [
+          h("img", { src: PHOTOS.karrota, alt: "Amber bottle of Karrota Eight Flowers IPA beside stemmed tulip glass and botanical blossoms", referrerpolicy: "no-referrer" }),
+          h("div", { class: "col-arch-mark", "aria-hidden": "true" }, [
+            h("span", { class: "col-arch-lobe" }),
+            h("span", { class: "col-arch-lobe" })
+          ])
+        ]),
+        h("a", { class: "col-tile col-tile--card", href: "#/release/inedit-pine-crate-4", "aria-label": "Finished Product Packing & Crates" }, [
+          h("div", { class: "col-card-inner" },
+            h("img", { src: PHOTOS.packing, alt: "Finished matte-black 750ml bottles packed in slatted pine crates and botanical six-pack cartons", referrerpolicy: "no-referrer" })
+          ),
+          h("span", { class: "col-card-label" }, "packing")
+        ]),
+        h("a", { class: "col-tile col-tile--bottom", href: "#/visit", "aria-label": "Bar Display Ice Buckets & Taps" },
+          h("img", { src: PHOTOS.bar, alt: "Chilled matte-black 750ml bottles in brushed stainless ice buckets on oiled walnut bar counter", referrerpolicy: "no-referrer" })
+        )
+      ])
+    ]);
+
+    page.append(posterSec, editorialSec, diptychSec, kitchenSec, roomSec, collageSec);
+    return page;
+  }
+
+  /* ---------- Full Releases & Packs Catalogue (#/releases) ---------- */
+  function renderReleasesPage() {
+    const page = h("div", { class: "page", "data-route": "releases" });
+    const searchIn = h("input", {
+      class: "input",
+      type: "search",
+      placeholder: "Search bottles, packs, hops, crates (e.g. Inedit, Karrota, pine)...",
+      value: state.menuSearch,
+      "aria-label": "Search releases and packs"
+    });
+    const grid = h("div", { class: "dish-grid" });
+    const filterBar = h("div", { class: "filter-bar" });
+    const cats = ["ALL", "INEDIT DAMM", "KARROTA IPA", "PACKS & BAR SETS"];
+
+    function draw(shouldAnimate = false) {
+      grid.innerHTML = "";
+      const q = state.menuSearch.trim().toLowerCase();
+      const filtered = RELEASES.filter((d) => {
+        const okCat = state.menuCategory === "ALL" || d.category === state.menuCategory;
+        const okQ = !q || `${d.name} ${d.short} ${d.meta} ${d.details}`.toLowerCase().includes(q);
+        return okCat && okQ;
+      });
+      if (filtered.length === 0) {
+        grid.appendChild(h("p", { style: "color:var(--ink-2);padding:32px 0" }, "No releases match that search. Try clearing filters."));
+      } else {
+        filtered.forEach((d) => grid.appendChild(buildReleaseCard(d, true)));
+      }
+      filterBar.querySelectorAll("button").forEach((b) => {
+        b.setAttribute("aria-pressed", b.dataset.cat === state.menuCategory ? "true" : "false");
+      });
+      if (shouldAnimate) animateDishFilterCards(grid);
+    }
+
+    cats.forEach((c) => {
+      const btn = h("button", { type: "button", class: "filter-btn", "data-cat": c, "aria-pressed": c === state.menuCategory ? "true" : "false" }, c);
+      btn.addEventListener("click", () => { state.menuCategory = c; draw(true); });
+      filterBar.appendChild(btn);
+    });
+    searchIn.addEventListener("input", () => { state.menuSearch = searchIn.value; draw(false); });
+    draw(false);
+
+    const packingNotes = [
+      ["Inedit Damm 750ml", "MATTE-BLACK UV-SHIELDED GLASS · 4.8% ABV · BARLEY & WHEAT COUPAGE"],
+      ["Karrota Eight Flowers", "330ML AMBER GLASS · 6.2% ABV · 55 IBU · 8 BOTANICAL BLOSSOMS"],
+      ["Finished Packing", "SLATTED SPANISH PINE CRATES (4×750ML) & 420GSM 6-PACK CARRIERS"],
+      ["Bar Display Spec", "4–6°C STEEL ICE BUCKETS FOR INEDIT · 6–8°C BACKLIT OAK & BRASS TAPS"]
+    ].map(([k, v]) =>
+      h("div", { class: "editorial-credit" }, [
+        h("span", { class: "editorial-credit-role" }, k),
+        h("span", { class: "editorial-credit-name" }, v)
+      ])
+    );
+
+    page.append(
+      h("section", { class: "route-head" }, h("div", { class: "route-head-inner" }, [
+        h("span", { class: "t-script" }, "poblenou dispatch · direct from line b-42"),
+        h("h1", { class: "t-h2", tabindex: "-1" }, ["Bottles, Packs & ", h("em", {}, "Bar Sets")]),
+        h("p", { class: "t-lead" }, "Order chilled single bottles, slatted pinewood 4-bottle crates of Inedit Damm, embossed 6-pack cartons of Karrota Eight Flowers IPA, or complete bar display glassware kits.")
+      ])),
+      h("section", { class: "menu-page-sec" }, [
+        h("div", { style: "display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center;margin-bottom:28px" }, [
+          filterBar,
+          h("div", { style: "width:min(340px,100%)" }, searchIn)
+        ]),
+        grid,
+        h("div", { class: "menu-notes-wrap" }, [
+          h("div", {}, [
+            h("span", { class: "t-script" }, "cellar & packaging specifications"),
+            h("h2", { class: "t-h2" }, ["Packing ", h("em", {}, "Standards")]),
+            h("p", { class: "t-lead", style: "margin-top:12px;font-size:15.5px" }, "Every order is pulled cold from our Barcelona dispatch floor, stamped with lot traceability, and packed for safe bar or home arrival.")
+          ]),
+          h("div", { class: "editorial-meta-stack" }, packingNotes)
+        ])
+      ])
+    );
+    return page;
+  }
+
+  /* ---------- Release Detail Route (#/release/:slug) ---------- */
+  function renderReleaseDetailPage(slug) {
+    const item = RELEASES.find((d) => d.slug === slug) || RELEASES[0];
+    const page = h("div", { class: "page", "data-route": "release" });
+    const addBtn = h("button", { type: "button", class: "btn" }, `ADD TO CASE · €${item.price}`);
+    addBtn.addEventListener("click", () => addToBag(item.slug));
+
+    const pdpPhoto = makePhoto(item.img, item.alt, item.name, "dish-pdp-photo");
+    page.appendChild(h("section", { class: "dish-pdp" }, [
+      pdpPhoto,
+      h("div", { class: "dish-pdp-panel" }, [
+        h("div", { style: "display:flex;flex-direction:column;gap:14px" }, [
+          h("a", { class: "tlink", href: "#/releases", style: "align-self:flex-start" }, "← BACK TO RELEASES"),
+          h("span", { class: "t-script", style: "color:var(--umber);margin-top:4px" }, `${item.category.toLowerCase()} · ${item.meta}`),
+          h("h1", { class: "t-h2", tabindex: "-1", style: "font-size:clamp(30px,3.4vw,48px)" }, item.name),
+          h("p", { style: "color:var(--cream-ink);font-size:16px;line-height:1.55" }, item.details)
+        ]),
+        h("div", { style: "display:flex;flex-direction:column;gap:18px" }, [
+          h("ul", { style: "border-top:1px solid rgba(42,30,25,0.22)" }, item.prep.map((line) =>
+            h("li", { style: "padding:12px 0;border-bottom:1px solid rgba(42,30,25,0.16);font-size:14px;color:#4A3B32" }, line)
+          )),
+          h("p", { style: "font-size:13.5px;font-weight:600;color:var(--umber)" }, item.pairing),
+          h("div", { style: "display:flex;flex-wrap:wrap;gap:14px" }, [
+            addBtn,
+            h("a", { class: "btn-outline", href: "#/visit" }, "TASTE AT THE BAR")
+          ])
+        ])
+      ])
+    ]));
+    return page;
+  }
+
+  /* ---------- Production Line & Packing Route (#/production) ---------- */
+  function renderProductionPage() {
+    const page = h("div", { class: "page", "data-route": "production" });
+
+    const productionFeature = h("section", { class: "diptych-sec", "aria-label": "Bottling line and finished packing overview" },
+      h("div", { class: "diptych-frame" }, [
+        h("div", { class: "ritual-copy" }, [
+          h("div", { class: "ritual-head" }, [
+            h("h2", { class: "ritual-title" }, [
+              "Line B-42",
+              h("br"),
+              "bottling &",
+              h("br"),
+              "packing."
+            ])
+          ]),
+          h("p", { class: "ritual-body" },
+            "Our Barcelona production hall bridges industrial bottling precision with hands-on artisanal finishing. Conditioned Inedit Damm wheat coupage and dry-hopped Karrota Eight Flowers IPA move through closed stainless steel manifolds into a CO₂-purged rotary filler running matte-black 750ml and amber 330ml glass. Every bottle clears optical level inspection before rolling directly onto our oak packing bench for pinewood crating, cream six-pack cartoning, and brass lot stamping."
+          )
+        ]),
+        h("div", { class: "ritual-photo" },
+          makePhoto(PHOTOS.production, "Automated Spanish brewery bottling production line carrying matte-black 750ml bottles and amber craft IPA bottles", "Line B-42 Bottling Hall", "ritual-photo-fill")
+        )
+      ])
+    );
+
+    const pFill = productionFeature.querySelector(".ritual-photo-fill");
+    if (pFill) {
+      pFill.style.width = "100%";
+      pFill.style.height = "100%";
+    }
+
+    // Interactive 4-Stage Production, Packing & Bar Display Explorer
+    const stagePhotoSlot = h("div", { class: "cellar-photo photo-fallback" });
+    const stageList = h("div", { class: "cellar-list", role: "tablist", "aria-label": "Production and bar display stages" });
+    const stageDetail = h("div", { class: "cellar-detail", role: "tabpanel" });
+
+    function drawStage(idx) {
+      state.stageIdx = idx;
+      const st = STAGES[idx];
+
+      stagePhotoSlot.innerHTML = "";
+      stagePhotoSlot.classList.remove("is-missing");
+      stagePhotoSlot.setAttribute("data-fallback", st.name);
+      const img = h("img", { src: st.img, alt: st.alt, loading: "eager", decoding: "async", referrerpolicy: "no-referrer" });
+      img.addEventListener("error", () => stagePhotoSlot.classList.add("is-missing"), { once: true });
+      stagePhotoSlot.appendChild(img);
+
+      stageList.querySelectorAll(".cellar-row").forEach((btn, i) => {
+        btn.setAttribute("aria-selected", i === idx ? "true" : "false");
+      });
+
+      stageDetail.innerHTML = "";
+      stageDetail.append(
+        h("p", { style: "font-size:11.5px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--umber)" }, st.kicker),
+        h("h3", { class: "t-h3", style: "margin-top:6px" }, `${st.code}. ${st.name}`),
+        h("p", { style: "margin-top:10px;font-size:15px;line-height:1.55;color:#4A3B32" }, st.summary),
+        h("div", { class: "stage-spec-grid" }, st.specs.map((sp) =>
+          h("div", { class: "stage-spec-item" }, [
+            h("span", { class: "stage-spec-label" }, sp.label),
+            h("span", { class: "stage-spec-val" }, sp.value)
+          ])
+        ))
+      );
+    }
+
+    STAGES.forEach((st, i) => {
+      const btn = h("button", {
+        type: "button",
+        class: "cellar-row",
+        role: "tab",
+        "aria-selected": i === state.stageIdx ? "true" : "false"
+      }, [
+        h("span", { class: "cellar-idx tnum" }, st.code),
+        h("div", { style: "display:flex;flex-direction:column;gap:3px" }, [
+          h("strong", { style: "font-family:var(--font-serif);font-size:20px;font-weight:500;color:var(--cream)" }, st.name),
+          h("span", { style: "font-size:11.5px;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-2)" }, st.kicker)
+        ]),
+        h("span", { class: "tnum", style: "font-size:13px;font-weight:600;color:var(--cream);white-space:nowrap" }, st.metric)
+      ]);
+      btn.addEventListener("click", () => drawStage(i));
+      stageList.appendChild(btn);
+    });
+    drawStage(state.stageIdx);
+
+    const stageExplorer = h("section", { class: "kitchen-sec", "aria-label": "Interactive four-stage production explorer" }, [
+      h("div", { class: "sec-head-split" }, [
+        h("div", {}, [
+          h("span", { class: "t-script" }, "select any stage to inspect specs & photography"),
+          h("h2", { class: "t-h2" }, ["Four Stages from ", h("em", {}, "Kettle to Bar")])
+        ]),
+        h("a", { class: "tlink", href: "#/releases" }, "ORDER PACKED CASES →")
+      ]),
+      h("div", { class: "cellar-grid" }, [
+        stagePhotoSlot,
+        h("div", { style: "display:flex;flex-direction:column" }, [
+          stageList,
+          stageDetail
+        ])
+      ])
+    ]);
+
+    const makeTurn = (spk, line) => h("p", {}, [h("span", { class: "dialogue-spk" }, `${spk}:`), line]);
+    const prodDialogue = h("section", { class: "story-band", "aria-label": "Production engineering notes" },
+      h("div", { class: "collage-dialogue", style: "margin-bottom:0" }, [
+        h("div", { class: "dialogue-col" }, [
+          makeTurn("PR", "Most visitors expect the rotary bottling line to feel detached from the craft brewing workshop."),
+          makeTurn("JV", "In reality, Line B-42 protects everything we built in the copper kettles. Double pre-evacuation CO₂ purging keeps Inedit's coriander-citrus aromatics and Karrota's eight-flower dry-hop crisp for months.")
+        ]),
+        h("div", { class: "dialogue-col" }, [
+          makeTurn("PR", "Then the finished packing bench takes over—slatted Spanish pine crates for matte-black 750ml bottles and heavy cream six-pack cartons for Karrota 330ml glass."),
+          makeTurn("MS", "When a bartender opens a crate at service, every label faces forward, every lot stamp matches, and every bottle goes straight onto ice or backlit oak shelving.")
+        ])
+      ])
+    );
+
+    page.append(
+      h("section", { class: "route-head" }, h("div", { class: "route-head-inner" }, [
+        h("span", { class: "t-script" }, "pau riera · rotary filling & crate packing"),
+        h("h1", { class: "t-h2", tabindex: "-1" }, ["Production Line & ", h("em", {}, "Packing")]),
+        h("p", { class: "t-lead" }, "Follow Inedit Damm and Karrota Eight Flowers IPA through copper mashing, automated stainless-steel bottling, slatted pinewood & carton packing, and chilled bar presentation.")
+      ])),
+      productionFeature,
+      stageExplorer,
+      prodDialogue
+    );
+    return page;
+  }
+
+  /* ---------- Workshop & Bar Display Story Route (#/workshop) ---------- */
+  function renderWorkshopPage() {
+    const page = h("div", { class: "page", "data-route": "workshop" });
+
+    // 1. Opening 3-photo triptych (Workshop, Production Line, Bar Display)
+    const storyTriptych = h("section", { class: "story-triptych-sec", "aria-label": "Workshop, production line and bar display" },
+      h("div", { class: "story-triptych" }, [
+        h("figure", { class: "story-triptych-item" }, [
+          h("img", { src: PHOTOS.workshop, alt: "Spanish brewmasters examining fresh hops and dried blossoms beside copper mash tuns", referrerpolicy: "no-referrer" }),
+          h("figcaption", { class: "story-triptych-cap" }, "01 · Copper Brewing Workshop")
+        ]),
+        h("figure", { class: "story-triptych-item" }, [
+          h("img", { src: PHOTOS.production, alt: "Stainless steel bottling production line filling matte-black and amber beer bottles", referrerpolicy: "no-referrer" }),
+          h("figcaption", { class: "story-triptych-cap" }, "02 · Line B-42 Rotary Bottling")
+        ]),
+        h("figure", { class: "story-triptych-item" }, [
+          h("img", { src: PHOTOS.bar, alt: "Sunlit Barcelona walnut bar counter displaying chilled matte-black bottles in ice buckets and amber IPA shelves", referrerpolicy: "no-referrer" }),
+          h("figcaption", { class: "story-triptych-cap" }, "03 · Chilled Bar Counter Display")
+        ])
+      ])
+    );
+
+    // 2. Magazine Origin & Coupage Spread
+    const originCredits = [
+      ["Head Brewmaster & Coupage", "JORDI VIDAL"],
+      ["Botanical Workshop & IPA", "MARINA SOLER"],
+      ["Bottling & Finished Packing", "PAU RIERA"]
+    ].map(([role, person]) =>
+      h("div", { class: "editorial-credit" }, [
+        h("span", { class: "editorial-credit-role" }, role),
+        h("span", { class: "editorial-credit-name" }, person)
+      ])
+    );
+
+    const originSpread = h("section", { class: "editorial-sec", "aria-label": "Barcelona workshop story" },
+      h("div", { class: "editorial-wrap" }, [
+        h("div", { class: "editorial-top" }, [
+          h("div", {}, h("p", { class: "editorial-byline-name" }, "INSIDE THE POBLENOU WORKSHOP")),
+          h("div", { class: "editorial-meta-stack" }, [
+            h("p", { class: "editorial-intro" }, "Housed inside a converted brick textile hall in Poblenou, our workshop pairs Barcelona's gastronomic brewing heritage with contemporary Spanish craft IPA—connecting every stage from copper mash tun to backlit walnut bar."),
+            ...originCredits
+          ])
+        ]),
+        h("div", {}, [
+          h("div", { class: "editorial-cols" }, [
+            h("div", { class: "editorial-col" }, [
+              h("p", {}, "Every morning begins at the grain mill and botanical bench. For Inedit Damm, Spanish two-row barley malt and unmalted wheat are mashed separately before meeting in a delicate coupage spiced with sweet Mediterranean orange peel, crushed coriander seed, and faint liquorice root."),
+              h("p", {}, "Across the copper walkway, MARINA weighs whole-cone hops and glass jars of eight dried flowers—chamomile, orange blossom, hibiscus, elderflower, lavender, jasmine, calendula, and wild rosemary flower—for Karrota Eight Flowers IPA.")
+            ]),
+            h("div", { class: "editorial-col" }, [
+              h("p", {}, "Rather than boiling delicate petals into bitterness, the Karrota workshop steeps its eight-flower blend during a cooled 78°C whirlpool rest, followed by a seven-day dry-hop charge in conical stainless fermenters."),
+              h("p", {}, "Once maturation completes, beer flows directly into Line B-42's rotary counter-pressure filler. Matte-black 750ml bottles shield Inedit's delicate wheat esters from light, while amber 330ml bottles guard Karrota's bright floral hop oils.")
+            ]),
+            h("div", { class: "editorial-col" }, [
+              h("p", {}, "Nothing leaves the packing table without inspection."),
+              h("p", {}, "PAU's team hand-slots Inedit 750ml bottles into slatted Spanish pine crates, folds embossed 420gsm six-pack carriers for Karrota Eight Flowers IPA, and inks each dispatch sheet with a brass lot stamp—ready for courier pallets or the sunlit tasting bar ten metres away.")
+            ])
+          ]),
+          h("p", { class: "editorial-folio tnum" }, "02 · WORKSHOP ARCHIVE")
+        ])
+      ])
+    );
+
+    // 3. Finished Product Packing Feature Diptych
+    const packingFeature = h("section", { class: "diptych-sec", "aria-label": "Finished product packing bench" },
+      h("div", { class: "diptych-frame" }, [
+        h("div", { class: "ritual-copy" }, [
+          h("div", { class: "ritual-head" }, [
+            h("h2", { class: "ritual-title" }, [
+              "Finished",
+              h("br"),
+              "product",
+              h("br"),
+              "packing."
+            ])
+          ]),
+          h("p", { class: "ritual-body" },
+            "Packaging is where brewery discipline meets hospitality display. On our oak dispatch workbench, finished matte-black 750ml Inedit Damm bottles are slotted into custom slatted Spanish pinewood crates engineered to prevent glass-on-glass contact while doubling as table-side back-bar displays. Beside them, 330ml amber bottles of Karrota Eight Flowers IPA move into heavy cream botanical six-pack carriers and reinforced fragile-stamped export cartons—every run sealed and tracked by hand-inked brass lot stamps."
+          )
+        ]),
+        h("div", { class: "ritual-photo" },
+          makePhoto(PHOTOS.packing, "Finished matte-black 750ml bottles in slatted pinewood crate beside cream six-pack botanical IPA carton and brass lot stamp", "Finished Product Packing", "ritual-photo-fill")
+        )
+      ])
+    );
+
+    const pkFill = packingFeature.querySelector(".ritual-photo-fill");
+    if (pkFill) {
+      pkFill.style.width = "100%";
+      pkFill.style.height = "100%";
+    }
+
+    // 3B. Botanicals & Craft Quad Essay
+    const botanicalEssaySec = h("section", { class: "story-band", "aria-label": "Botanical and brewing craft" },
+      h("div", { class: "story-essay-grid" }, [
+        h("figure", { class: "story-photo-figure" }, [
+          h("div", { class: "story-photo-frame" },
+            h("img", { src: PHOTOS.karrota, alt: "Karrota Eight Flowers IPA amber bottle beside stemmed tulip glass and dried blossoms", referrerpolicy: "no-referrer" })
+          ),
+          h("figcaption", { class: "story-photo-cap tnum" }, "03 · KARROTA EIGHT FLOWERS BOTANICAL INFUSION")
+        ]),
+        h("div", { class: "story-quad-wrap" }, [
+          h("h2", { class: "story-quad-lead" }, "Four disciplines uniting Spanish gastronomic wheat coupage and botanical craft IPA from workshop to bar."),
+          h("div", { class: "story-quad-grid" }, [
+            h("div", { class: "story-quad-item" }, [
+              h("h3", { class: "story-quad-title" }, "Barley & Wheat Coupage"),
+              h("p", { class: "story-quad-body" }, "Inedit Damm pairs crisp Spanish two-row barley malt with soft unmalted wheat, brewed separately and blended with coriander, sweet orange peel, and liquorice for creamy, fine-bubbled elegance.")
+            ]),
+            h("div", { class: "story-quad-item" }, [
+              h("h3", { class: "story-quad-title" }, "Eight Flowers Bouquet"),
+              h("p", { class: "story-quad-body" }, "Karrota Eight Flowers IPA steeps chamomile, orange blossom, hibiscus, elderflower, lavender, jasmine, calendula, and wild rosemary flower at 78°C alongside whole-cone Cascade and Citra hops.")
+            ]),
+            h("div", { class: "story-quad-item" }, [
+              h("h3", { class: "story-quad-title" }, "Line B-42 Precision"),
+              h("p", { class: "story-quad-body" }, "Our rotary counter-pressure bottling line flushes every 750ml matte-black and 330ml amber bottle twice with CO₂ before filling, keeping dissolved oxygen below 25 ppb for long-lived freshness.")
+            ]),
+            h("div", { class: "story-quad-item" }, [
+              h("h3", { class: "story-quad-title" }, "Bar Display Standards"),
+              h("p", { class: "story-quad-body" }, "Inedit Damm rests at 4–6°C in brushed stainless ice buckets for half-full white-wine pours, while Karrota glows on backlit oak shelving and pours from brass draught taps at 6–8°C into tulips.")
+            ])
+          ])
+        ])
+      ])
+    );
+
+    // 3C. Editorial Poster Spread (Team & Craft)
+    const timelineSec = h("section", { class: "story-band", "aria-label": "Brewery leads and daily craft" },
+      h("div", { class: "story-poster-spread" }, [
+        h("div", { class: "story-poster-cols" }, [
+          h("p", {}, "Casa Malta's Poblenou brewhouse and bar run around three leads working across workshop, bottling line, and tasting counter: Jordi Vidal, Marina Soler, and Pau Riera."),
+          h("p", {}, "Each week pairs copper-kettle coupage and botanical dry-hopping with rotary bottling runs, pinewood crating, and chilled bar display service."),
+          h("p", {}, "Tours open directly onto the production floor at 17:00 and 19:00 before guests move to the walnut bar for guided flights of Inedit Damm and Karrota Eight Flowers IPA.")
+        ]),
+        h("div", { class: "story-poster-lower" }, [
+          h("span", { class: "story-poster-vert" }, "Casa Malta Barcelona presents"),
+          h("h2", { class: "story-poster-names" }, [
+            "Jordi Vidal",
+            h("br"),
+            "Marina Soler",
+            h("br"),
+            "Pau Riera"
+          ]),
+          h("span", { "aria-hidden": "true" })
+        ])
+      ])
+    );
+
+    // 3D. Bar Display Philosophy + Stacked Photos
+    const barNarrativeSec = h("section", { class: "story-band", "aria-label": "Bar display philosophy" },
+      h("div", { class: "story-cellar-pair" }, [
+        h("div", { class: "story-stagger-wrap" }, [
+          h("h2", { class: "story-stagger-quote" }, "“HOW A BOTTLE DISPLAYS IN THE BAR SHAPES THE VERY FIRST SIP.”"),
+          h("div", { class: "story-stagger-indent" }, [
+            h("p", { class: "story-stagger-lead" }, "Along our sunlit walnut bar on Carrer de Pujades, every bottle sits in plain sight—matte-black Inedit Damm gleaming with condensation inside steel ice buckets, and golden amber Karrota bottles framed on warm backlit oak."),
+            h("div", { class: "story-stagger-cols" }, [
+              h("p", {}, "We designed our bar display like a Mediterranean cellar library. Rather than hiding bottles inside frosted under-counter doors, backlit slatted oak shelves showcase Karrota Eight Flowers IPA at eye level using cool zero-UV LED strips that protect hop aromatics while highlighting the amber glass and botanical cream labels."),
+              h("p", {}, "Across the front walnut slab, heavy brushed-steel ice buckets hold matte-black 750ml Inedit Damm bottles at a steady 4–6°C. Guests watch staff pour half-filled white-wine glasses beside brass draught taps pouring Karrota Eight Flowers IPA into stemmed tulips—turning bar presentation into quiet theatre.")
+            ])
+          ])
+        ]),
+        h("div", { class: "story-photo-stack" }, [
+          h("figure", { class: "story-photo-figure" }, [
+            h("div", { class: "story-photo-frame story-photo-frame--wide" },
+              h("img", { src: PHOTOS.bar, alt: "Sunlit Barcelona bar displaying chilled matte-black bottles in ice buckets and amber craft IPA bottles on backlit oak shelving", referrerpolicy: "no-referrer" })
+            ),
+            h("figcaption", { class: "story-photo-cap" }, "WALNUT BAR COUNTER · ICE BUCKETS & BACKLIT OAK")
+          ]),
+          h("figure", { class: "story-photo-figure" }, [
+            h("div", { class: "story-photo-frame story-photo-frame--wide" },
+              h("img", { src: PHOTOS.inedit, alt: "Matte-black 750ml Inedit Damm bottle poured into crystal white-wine stem in late afternoon light", referrerpolicy: "no-referrer" })
+            ),
+            h("figcaption", { class: "story-photo-cap" }, "INEDIT DAMM · 4–6°C WHITE-WINE GLASS SERVICE")
+          ])
+        ])
+      ])
+    );
+
+    // 4. Three Production Pillars (Sharp Cream Cards)
+    const pillars = [
+      { img: PHOTOS.workshop, t: "Copper Brewing Workshop", body: "Two-vessel copper mash tuns and oak botanical sorting bench for Spanish barley-wheat coupage and Karrota's eight-flower infusion." },
+      { img: PHOTOS.production, t: "Automated Production Line", body: "Line B-42 stainless steel rotary filler and crown capper handling 750ml matte-black Inedit and 330ml amber Karrota glass." },
+      { img: PHOTOS.packing, t: "Finished Product Packing", body: "Slatted Spanish pinewood 4-bottle crates, heavy cream 6-pack botanical carriers, and brass lot stamping ready for bar dispatch." }
+    ];
+
+    const pillarGrid = h("section", { class: "story-grid", "aria-label": "Production and packing stations" }, pillars.map((p) =>
+      h("article", { class: "story-card" }, [
+        makePhoto(p.img, p.t, p.t),
+        h("div", { class: "story-card-body" }, [
+          h("h2", { class: "t-h3" }, p.t),
+          h("p", { style: "font-size:14.5px;color:#4A3B32" }, p.body)
+        ])
+      ])
+    ));
+
+    // 5. Closing Dialogue
+    const makeTurn = (spk, line) => h("p", {}, [h("span", { class: "dialogue-spk" }, `${spk}:`), line]);
+    const storyEndSec = h("section", { class: "collage-sec", "aria-label": "Workshop dialogue" }, [
+      h("div", { class: "collage-dialogue", style: "margin-bottom:0" }, [
+        h("div", { class: "dialogue-col" }, [
+          makeTurn("MS", "Guests love walking straight from the copper mash tuns and rotary bottling belt out into the sunlit tasting bar."),
+          makeTurn("JV", "Seeing the actual crates, the eight dried blossoms, and the chilled black bottles in steel ice buckets connects the craft to every glass.")
+        ]),
+        h("div", { class: "dialogue-col" }, [
+          makeTurn("PR", "Whether someone orders a single pour at the counter or a slatted pine crate for their own dining table, it comes from the same run."),
+          makeTurn("JV", "That is Barcelona brewing at its best: transparent, fragrant, and made for sharing.")
+        ])
+      ])
+    ]);
+
+    page.append(
+      h("section", { class: "route-head" }, h("div", { class: "route-head-inner" }, [
+        h("span", { class: "t-script" }, "jordi vidal, marina soler & pau riera"),
+        h("h1", { class: "t-h2", tabindex: "-1" }, ["Workshop & ", h("em", {}, "Bar Display")]),
+        h("p", { class: "t-lead" }, "Inside our Poblenou copper brewhouse, botanical infusion bench, finished product packing floor, and sunlit Barcelona tasting bar.")
+      ])),
+      storyTriptych,
+      originSpread,
+      packingFeature,
+      botanicalEssaySec,
+      timelineSec,
+      barNarrativeSec,
+      pillarGrid,
+      storyEndSec
+    );
+    return page;
+  }
+
+  /* ---------- Visit & Bar Tasting Booking Page (#/visit) ---------- */
+  function renderVisitPage() {
+    const page = h("div", { class: "page", "data-route": "visit" });
+    const times = ["16:30", "17:30", "19:00", "20:30", "21:30"];
+    let selectedTime = "19:00";
+
+    const formBox = h("div", { class: "form-box" });
+    const nameIn = h("input", { class: "input", id: "res-name", type: "text", required: "true", placeholder: "Elena Puig" });
+    const emailIn = h("input", { class: "input", id: "res-email", type: "email", required: "true", placeholder: "elena@correo.es" });
+    const guestsIn = h("select", { class: "input", id: "res-guests" }, [1, 2, 3, 4, 6, 8].map((n) => h("option", { value: n }, `${n} ${n === 1 ? "Guest" : "Guests"}`)));
+    const todayIso = new Date().toISOString().split("T")[0];
+    const dateIn = h("input", { class: "input", id: "res-date", type: "date", value: todayIso, min: todayIso });
+    const expIn = h("select", { class: "input", id: "res-zone" }, [
+      h("option", { value: "Bar Display Tasting Flight (Inedit + Karrota)" }, "Bar Display Tasting Flight (Inedit + Karrota)"),
+      h("option", { value: "Production Line & Packing Floor Tour + Flight" }, "Production Line & Packing Floor Tour + Flight"),
+      h("option", { value: "Copper Workshop & Eight-Flower Botanical Session" }, "Copper Workshop & Eight-Flower Botanical Session")
+    ]);
+    const notesIn = h("textarea", { class: "input textarea", id: "res-notes", placeholder: "Hospitality trade inquiry, private crate order, pairing preferences..." });
+    const errBox = h("p", { class: "err-msg", hidden: true });
+
+    const timeRow = h("div", { class: "slot-group", role: "group", "aria-label": "Preferred session time" });
+    times.forEach((t) => {
+      const btn = h("button", { type: "button", class: "slot-btn", "aria-pressed": t === selectedTime ? "true" : "false" }, t);
+      btn.addEventListener("click", () => {
+        selectedTime = t;
+        timeRow.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.textContent === selectedTime ? "true" : "false"));
+      });
+      timeRow.appendChild(btn);
+    });
+
+    const form = h("form", { novalidate: "true", style: "display:flex;flex-direction:column;gap:22px" }, [
+      h("div", { class: "field-grid field-grid--2" }, [
+        h("div", {}, [h("label", { class: "field-label", for: "res-name" }, "Full Name"), nameIn]),
+        h("div", {}, [h("label", { class: "field-label", for: "res-email" }, "Email Address"), emailIn])
+      ]),
+      h("div", { class: "field-grid field-grid--2" }, [
+        h("div", {}, [h("label", { class: "field-label", for: "res-date" }, "Date"), dateIn]),
+        h("div", {}, [h("label", { class: "field-label", for: "res-guests" }, "Group Size"), guestsIn])
+      ]),
+      h("div", {}, [h("span", { class: "field-label" }, "Session Time"), timeRow]),
+      h("div", {}, [h("label", { class: "field-label", for: "res-zone" }, "Experience"), expIn]),
+      h("div", {}, [h("label", { class: "field-label", for: "res-notes" }, "Tasting or Trade Notes (Optional)"), notesIn]),
+      errBox,
+      h("button", { type: "submit", class: "btn" }, "CONFIRM TASTING & TOUR")
+    ]);
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      if (!nameIn.value.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailIn.value.trim())) {
+        errBox.textContent = "Please enter your name and a valid email address.";
+        errBox.hidden = false;
+        return;
+      }
+      const ref = `#CM-${Math.floor(1000 + Math.random() * 8999)}`;
+      formBox.innerHTML = "";
+      const resetBtn = h("button", { type: "button", class: "btn-outline", style: "align-self:flex-start;margin-top:8px" }, "BOOK ANOTHER SESSION");
+      resetBtn.addEventListener("click", () => navigate("#/visit", true));
+      const confirmCard = h("div", { class: "confirm-card" }, [
+        h("p", { style: "font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--blush)" }, `Booking ${ref} Confirmed`),
+        h("h2", { class: "t-h3" }, `We'll welcome you on ${dateIn.value} at ${selectedTime}`),
+        h("p", { style: "color:var(--ink-2)" }, `${guestsIn.value} ${Number(guestsIn.value) === 1 ? "guest" : "guests"} · ${expIn.value} · Confirmation sent to ${emailIn.value.trim()}`),
+        resetBtn
+      ]);
+      formBox.appendChild(confirmCard);
+      animateConfirmCard(confirmCard);
+    });
+
+    formBox.appendChild(form);
+
+    page.append(
+      h("section", { class: "route-head" }, h("div", { class: "route-head-inner" }, [
+        h("span", { class: "t-script" }, "wednesday to sunday · 16:00 to 23:30"),
+        h("h1", { class: "t-h2", tabindex: "-1" }, ["Visit the ", h("em", {}, "Bar & Brewhouse")]),
+        h("p", { class: "t-lead" }, "Reserve a seat at our sunlit Barcelona bar display for guided Inedit Damm and Karrota Eight Flowers IPA flights, or walk the copper workshop and Line B-42 bottling hall.")
+      ])),
+      h("section", { class: "reserve-grid" }, [
+        formBox,
+        h("div", { style: "display:flex;flex-direction:column;gap:24px" }, [
+          makePhoto(PHOTOS.bar, "Sunlit Barcelona beer bar counter displaying matte-black 750ml bottles in ice buckets and amber IPA on backlit oak shelves", "Casa Malta Bar Display", "room-photo"),
+          h("div", { class: "room-panel" }, [
+            h("div", {}, [
+              h("span", { class: "t-script" }, "carrer de pujades 118"),
+              h("h2", { class: "t-h3" }, "Bar Display & Tour Details")
+            ]),
+            h("dl", { class: "info-dl" }, [
+              h("div", { class: "info-dl-row" }, [h("dt", {}, "Address"), h("dd", {}, "Carrer de Pujades 118, Poblenou, Barcelona")]),
+              h("div", { class: "info-dl-row" }, [h("dt", {}, "Metro"), h("dd", {}, "Bogatell / Llacuna (L4 · 4 min walk)")]),
+              h("div", { class: "info-dl-row" }, [h("dt", {}, "Walk-Ins"), h("dd", {}, "Walnut bar stools open nightly for chilled pours")]),
+              h("div", { class: "info-dl-row" }, [h("dt", {}, "Trade & Bars"), h("dd", {}, "Wholesale crates & displays: cellar@casamalta.es")])
+            ])
+          ])
+        ])
+      ])
+    );
+    return page;
+  }
+
+  /* ---------- Router & Chrome Wiring ---------- */
+  function parseRoute(hash) {
+    const clean = (hash || "#/").replace(/^#/, "").toLowerCase() || "/";
+    if (clean === "/" || clean === "/home") return { key: "home" };
+    if (clean === "/releases" || clean === "/menu") return { key: "releases" };
+    if (clean.startsWith("/release/")) return { key: "release", slug: clean.slice(9) };
+    if (clean.startsWith("/dish/")) return { key: "release", slug: clean.slice(6) };
+    if (clean === "/production" || clean === "/cellar") return { key: "production" };
+    if (clean === "/workshop" || clean === "/story") return { key: "workshop" };
+    if (clean === "/visit" || clean === "/reserve") return { key: "visit" };
+    return { key: "home" };
+  }
+
+  function navigate(hash, force = false) {
+    if (!force && location.hash === hash) return;
+    if (location.hash !== hash) location.hash = hash;
+    renderCurrentRoute();
+  }
+
+  function renderCurrentRoute() {
+    const route = parseRoute(location.hash);
+    document.documentElement.classList.toggle("on-home-route", route.key === "home");
+
+    document.querySelectorAll("[data-nav]").forEach((a) => {
+      if (a.getAttribute("data-nav") === route.key || (route.key === "release" && a.getAttribute("data-nav") === "releases")) {
+        a.setAttribute("aria-current", "page");
+      } else {
+        a.removeAttribute("aria-current");
+      }
+    });
+
+    mainEl.innerHTML = "";
+    let view;
+    if (route.key === "releases") view = renderReleasesPage();
+    else if (route.key === "release") view = renderReleaseDetailPage(route.slug);
+    else if (route.key === "production") view = renderProductionPage();
+    else if (route.key === "workshop") view = renderWorkshopPage();
+    else if (route.key === "visit") view = renderVisitPage();
+    else view = renderHome();
+
+    mainEl.appendChild(view);
+    window.scrollTo(0, 0);
+    choreographRoute(view, route.key);
+    announcerEl.textContent = `Navigated to ${route.key}`;
+  }
+
+  window.addEventListener("hashchange", renderCurrentRoute);
+
+  /* Mobile Menu Sheet */
+  function openMenu() {
+    menuSheet.hidden = false;
+    document.documentElement.style.overflow = "hidden";
+    animateMenuSheetOpen(menuSheet);
+    document.getElementById("menu-close-btn").focus();
+  }
+  function closeMenu() {
+    if (menuSheet.hidden) return;
+    animateMenuSheetClose(menuSheet, () => {
+      menuSheet.hidden = true;
+      document.documentElement.style.overflow = "";
+    });
+  }
+  document.getElementById("menu-btn").addEventListener("click", openMenu);
+  document.getElementById("menu-close-btn").addEventListener("click", closeMenu);
+  menuSheet.querySelectorAll("a").forEach((a) => a.addEventListener("click", closeMenu));
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      if (!bagBackdrop.hidden) closeBag();
+      if (!menuSheet.hidden) closeMenu();
+    }
+  });
+
+  /* Copy Trade & Bar Email */
+  document.getElementById("footer-copy-email").addEventListener("click", async () => {
+    const status = document.getElementById("footer-copy-status");
+    try {
+      await navigator.clipboard.writeText("cellar@casamalta.es");
+      status.textContent = "Copied cellar@casamalta.es";
+    } catch {
+      status.textContent = "cellar@casamalta.es";
+    }
+  });
+
+  initGlobalMotion();
+  renderCurrentRoute();
+})();
+</script>
+</body>
+</html>
