@@ -171,6 +171,7 @@ const htmlInputs = discoverHtmlInputs(rootDir);
 const importmapTable = parseImportmaps(htmlInputs);
 
 export default defineConfig({
+  base: '/spanish-alcohol/',
   appType: 'mpa',
   base: './',
   plugins: [aisSyncStaticAndImportmapPlugin(importmapTable)],
