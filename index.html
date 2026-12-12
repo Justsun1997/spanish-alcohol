@@ -2683,6 +2683,7 @@ import {
     signatures: "./src/assets/images/spanish_brewing_signatures_1797036165620.jpg",
     production: "./src/assets/images/brewery_production_line_1797035567165.jpg",
     workshop: "./src/assets/images/brewing_workshop_craft_1797035568642.jpg",
+    poblenouWorkshop: "./src/assets/images/poblenou_workshop_interior_1797036747155.jpg",
     packing: "./src/assets/images/finished_product_packing_1797035570474.jpg",
     bar: "./src/assets/images/bar_display_counter_1797035570004.jpg"
   };
@@ -3608,7 +3609,15 @@ import {
     const originSpread = h("section", { class: "editorial-sec", "aria-label": "Barcelona workshop story" },
       h("div", { class: "editorial-wrap" }, [
         h("div", { class: "editorial-top" }, [
-          h("div", {}, h("p", { class: "editorial-byline-name" }, "INSIDE THE POBLENOU WORKSHOP")),
+          h("div", { class: "editorial-lead-col" }, [
+            h("p", { class: "editorial-byline-name" }, "INSIDE THE POBLENOU WORKSHOP"),
+            makePhoto(
+              PHOTOS.poblenouWorkshop,
+              "Sunlit converted red-brick textile hall brewing workshop in Poblenou, Barcelona with copper mash kettles, stainless fermenters, burlap Spanish malt sacks, and botanical flower jars on an oak workbench",
+              "Poblenou Brick Brewing Workshop",
+              "editorial-lead-photo"
+            )
+          ]),
           h("div", { class: "editorial-meta-stack" }, [
             h("p", { class: "editorial-intro" }, "Housed inside a converted brick textile hall in Poblenou, our workshop pairs Barcelona's gastronomic brewing heritage with contemporary Spanish craft IPA—connecting every stage from copper mash tun to backlit walnut bar."),
             ...originCredits
